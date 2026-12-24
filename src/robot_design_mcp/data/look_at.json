@@ -1,0 +1,152 @@
+[
+{
+"kind": "Servo arm",
+"id": "roboarm6",
+"look_at": "loose sleeve as second pivot, so the screw can be tight"
+},
+{
+"kind": "Servo arm",
+"id": "so-arm100",
+"look_at": "the servo body is part of the link"
+},
+{
+"kind": "Stepper arm",
+"id": "parol6-desktop-robot-arm",
+"look_at": "separate hard stops, lids over belts"
+},
+{
+"kind": "Stepper arm",
+"id": "bcn3d-moveo",
+"look_at": "driven pulley is part of the link"
+},
+{
+"kind": "Gripper",
+"id": "st3215-servo-gripper",
+"look_at": "steel rail guides, printed arms only push"
+},
+{
+"kind": "Gripper",
+"id": "open-gripper-mini",
+"look_at": "one pinion between two racks"
+},
+{
+"kind": "Gripper",
+"id": "mobile-robot-gripper",
+"look_at": "one geared base, a jaw for each object"
+},
+{
+"kind": "Hand or prosthetic",
+"id": "underactuated-prosthetic-hand",
+"look_at": "floating pulleys share one motor"
+},
+{
+"kind": "Hand or prosthetic",
+"id": "grasp-bionic-hand",
+"look_at": "pads cast in a mould made from the finger"
+},
+{
+"kind": "Four legs",
+"id": "qbi-cad",
+"look_at": "horn one side, bearing the other, clear part numbers"
+},
+{
+"kind": "Four legs",
+"id": "pluto-cad",
+"look_at": "round motors held between ring plates on tubes"
+},
+{
+"kind": "Six legs",
+"id": "hexapod-robot-2",
+"look_at": "skeleton, then envelopes, then parts"
+},
+{
+"kind": "Six legs",
+"id": "rdc-2026-hexapod",
+"look_at": "knee moved by a bar, no servo in the shin"
+},
+{
+"kind": "Two legs or humanoid",
+"id": "open-duck-mini",
+"look_at": "joints held on both sides, stand for setting zero"
+},
+{
+"kind": "Two legs or humanoid",
+"id": "poppy-humanoid",
+"look_at": "lattice links, forks round the servo"
+},
+{
+"kind": "Two legs or humanoid",
+"id": "coconuts",
+"look_at": "motors at the hip, belts and bars to the foot"
+},
+{
+"kind": "Wheeled base",
+"id": "lekiwi",
+"look_at": "one hole grid on both decks"
+},
+{
+"kind": "Wheeled base",
+"id": "roam-e",
+"look_at": "battery drawer, a carrier for each board"
+},
+{
+"kind": "Contest car",
+"id": "lazygo-wro2025",
+"look_at": "motor seat and axle bearing in one part"
+},
+{
+"kind": "Contest car",
+"id": "wro2026-future-engineers-2",
+"look_at": "circuit board is the chassis"
+},
+{
+"kind": "Rover",
+"id": "papaya-pathfinder",
+"look_at": "bar that averages both rockers"
+},
+{
+"kind": "Rover",
+"id": "kalman-robot",
+"look_at": "one joint housing repeated along the arm"
+},
+{
+"kind": "Gearbox or actuator",
+"id": "anti-backlash-cycloidal-actuator",
+"look_at": "split ring takes the play out"
+},
+{
+"kind": "Gearbox or actuator",
+"id": "qdd5010-actuator",
+"look_at": "windows cool the motor, one thin output bearing"
+},
+{
+"kind": "Pan-tilt or turntable",
+"id": "pan-tilt-mount",
+"look_at": "large printed ball bearing"
+},
+{
+"kind": "Pan-tilt or turntable",
+"id": "yapo-robot",
+"look_at": "small bearings as rollers round the rim"
+},
+{
+"kind": "Enclosure or shell",
+"id": "zana",
+"look_at": "quarters with inside flanges, no visible screws"
+},
+{
+"kind": "Enclosure or shell",
+"id": "robot-penguin",
+"look_at": "inner frame carries, shell only clips on"
+},
+{
+"kind": "Drone",
+"id": "typhon",
+"look_at": "one key locks four equal arms"
+},
+{
+"kind": "Drone",
+"id": "3d-printed-fpv-drone-frame",
+"look_at": "inserts pressed in from the far side"
+}
+]

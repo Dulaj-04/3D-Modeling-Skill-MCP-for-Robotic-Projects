@@ -1,0 +1,261 @@
+[
+{
+"feature": "Screws",
+"put_it": "Close to the force and spread wide, round the place where the parts want to open. Never all in one line across a thin part",
+"because": "A wide pattern resists tilting with less pull on each screw",
+"otherwise": "The joint rocks, or the row of holes becomes a tear line",
+"source": "[Slant 3D](https://youtu.be/NLeTvSaPJIs)"
+},
+{
+"feature": "Screw hole near an edge",
+"put_it": "Move it inwards, or thicken the plastic round it by a few mm",
+"because": "Stress round the hole grows into cracks",
+"otherwise": "The edge breaks out under vibration",
+"source": "[Slant 3D](https://youtu.be/lGnpz8q4STw), [Lost In Tech](https://youtu.be/8F4G-OyXHJs)"
+},
+{
+"feature": "Locating pins or steps",
+"put_it": "Two, as far apart as possible, beside the screws. One round hole and one slot",
+"because": "Screw holes have play, and distance makes the same play a smaller angle",
+"otherwise": "Plates shift until wheels stand crooked",
+"source": "[Clough42](https://youtu.be/g4hQ4XcZXJU); pin and slot: reading"
+},
+{
+"feature": "Nut or insert",
+"put_it": "On the far side from the screw head, with full walls round it",
+"because": "The screw then pulls it into the plastic",
+"otherwise": "It is pulled out together with a plug of plastic",
+"source": "[Made with Layers](https://youtu.be/eNMAFTeowFs); far side: reading"
+},
+{
+"feature": "Two bearings on a shaft",
+"put_it": "As far apart as space allows, with the load between them or close to one. Not three",
+"because": "Distance turns bearing play into less wobble",
+"otherwise": "Close together it wobbles, with a third it binds",
+"source": "[Wolfpack](https://youtu.be/9Rcjy0x6CSQ); distance: reading"
+},
+{
+"feature": "Bearing under a turning base",
+"put_it": "As wide as possible, centre open",
+"because": "The arm's tipping force is held at a long distance",
+"otherwise": "The whole arm wobbles at the base",
+"source": "[WhippetInTech](https://youtu.be/3EGTNYefZMA)"
+},
+{
+"feature": "Small gear on a motor",
+"put_it": "Shaft held on both sides, motor seat and other shaft in the same part",
+"because": "Teeth push the shafts apart",
+"otherwise": "The gear climbs out or skips",
+"source": "[RoTechnic](https://youtu.be/xv5cd7Bg7Uk); same part: reading"
+},
+{
+"feature": "Motor and battery",
+"put_it": "Low, near the middle of the wheels, or close to the joint axis on an arm",
+"because": "Weight far out has to be lifted and stopped again and again",
+"otherwise": "The robot tips, the shoulder motor stalls",
+"source": "[OmArTronics](https://youtu.be/kEEwkNeE9UQ) (arm); reading"
+},
+{
+"feature": "Rib",
+"put_it": "Along the line from load to mounting screw, joined to a wall at both ends. Thicken first, and keep it diagonal to the bed",
+"because": "A rib works only when it is pushed or pulled along its length",
+"otherwise": "It adds print time and no strength, or sags in print",
+"source": "[Slant 3D](https://youtu.be/8vz9b0zNMVg); load line: reading"
+},
+{
+"feature": "Inside corner",
+"put_it": "Round it where the force turns, most of all at the root of an arm, hook or snap",
+"because": "A sharp corner gathers the stress in one line",
+"otherwise": "It cracks there first",
+"source": "[Kody Rogers](https://youtu.be/C5PMA0Irozk), [Slant 3D](https://youtu.be/_y8Yvu1FQIE)"
+},
+{
+"feature": "Weight-saving window",
+"put_it": "In the middle, between the force paths. Keep a ring round each hole and both outer edges",
+"because": "The middle of a bent part carries little",
+"otherwise": "The part folds at the window",
+"source": "[Ozone Robotics](https://youtu.be/0RI9MWFob0A); edges: reading"
+},
+{
+"feature": "Split between two parts",
+"put_it": "Where little force passes, on a face that lets both halves lie flat. At the axle line if a shaft must drop in",
+"because": "The joint is weaker than the solid part",
+"otherwise": "The seam opens, or a half needs supports",
+"source": "reading"
+},
+{
+"feature": "Snap",
+"put_it": "Nub in the middle of a long wall, about half the wall long. Spring part behind a slot, with empty room to bend",
+"because": "A wall bends most there",
+"otherwise": "Near a corner the nub shears, without room the spring breaks",
+"source": "[Adafruit](https://youtu.be/VVmOtM60VWw) (size), [Maker's Muse](https://youtu.be/FzCm1iTf8PA) (room); place: reading"
+},
+{
+"feature": "Cable",
+"put_it": "Through the joint axis or close beside it, with a clamp before the plug. On a motor, out on the side away from the output",
+"because": "Near the axis its length hardly changes",
+"otherwise": "It is pulled, pinched or worn at every turn",
+"source": "[Munro Live](https://youtu.be/CSJydnLzBAo); clamp: reading"
+},
+{
+"feature": "Hard stop",
+"put_it": "Far from the axis, on the stronger part",
+"because": "The same twist gives less force at a longer distance",
+"otherwise": "The stop or the gear breaks",
+"source": "reading"
+},
+{
+"feature": "Sensor",
+"put_it": "First, before the chassis, with its view drawn as a solid",
+"because": "Its position decides what the robot can know",
+"otherwise": "It looks at a wheel, the floor or over the wall",
+"source": "[Carltron-FE-2026](https://github.com/carltron-aero/Carltron-FE-2026), [WRO2025-FE-StormsNGR](https://github.com/MoCsabi/WRO2025-FE-StormsNGR)"
+},
+{
+"feature": "Belt",
+"put_it": "Both pulleys on one plate, with a tensioner",
+"because": "Two plates move apart under load",
+"otherwise": "Teeth jump",
+"source": "[Spectrum3847](https://youtu.be/z__6_5ReB0M)"
+},
+{
+"feature": "Slider",
+"put_it": "Guide it over a long length, or drive both ends",
+"because": "A push beside the guide twists it",
+"otherwise": "It jams",
+"source": "[Engineezy](https://youtu.be/qcKArylBdE0)"
+},
+{
+"feature": "Battery, plug, switch",
+"put_it": "On the side a hand can reach in the finished robot",
+"because": "They are touched every day, the rest is not",
+"otherwise": "A battery change means taking the robot apart",
+"source": "[Ozone Robotics](https://youtu.be/0RI9MWFob0A); reading"
+},
+{
+"feature": "Lid screws",
+"put_it": "In the four corners, in round posts that melt into both walls, with the lid's lip stepping round them",
+"because": "The corner is stiffest and the board cannot use it",
+"otherwise": "A free-standing post snaps off",
+"source": "[FLA Labs](https://youtu.be/IQBCHTy2dm4) (posts); corner: reading"
+},
+{
+"feature": "Screws of a round housing",
+"put_it": "Outside the gears, spaced evenly round the edge. A second, smaller circle for the motor or output",
+"because": "Even pressure, and each can be opened alone",
+"otherwise": "The housing gapes, or a motor change opens the gearbox",
+"source": "[Stuff Gets Made](https://youtu.be/us8fyV54n0g) (motor on its own mount); circles: reading"
+},
+{
+"feature": "Motor mount ring",
+"put_it": "Open on one side, like a C",
+"because": "The cable and the screwdriver need a way in",
+"otherwise": "The cable is pinched",
+"source": "reading"
+},
+{
+"feature": "Set screw",
+"put_it": "In a plain collar beside the teeth, aimed at the shaft centre",
+"because": "It must reach the shaft and miss the belt",
+"otherwise": "It slips, or damages the teeth",
+"source": "[BKCad](https://youtu.be/4Luh5_cU83M) (reach); collar: reading"
+},
+{
+"feature": "Mounting ear",
+"put_it": "Low on the wall, widened into it by a 45 degree slope",
+"because": "The slope prints without support and leads the pull into the wall",
+"otherwise": "The ear cracks off",
+"source": "[Slant 3D](https://youtu.be/lGnpz8q4STw)"
+},
+{
+"feature": "Screws of a slider rail or hinge",
+"put_it": "Rail: on the centre line, one near each end, heads sunk. Hinge: outer corners, staggered, away from the barrel",
+"because": "The slider or the driver must get past",
+"otherwise": "The slider hits a head, the leaf splits along the holes",
+"source": "reading"
+},
+{
+"feature": "Holes in a gear or cycloidal disc",
+"put_it": "On one circle, halfway between the bearing seat and the teeth",
+"because": "Solid material stays on both sides",
+"otherwise": "The thin bridge breaks",
+"source": "reading"
+},
+{
+"feature": "Corner bracket",
+"put_it": "One solid block with sockets round the rails, outer corner cut flat",
+"because": "Force runs through the block",
+"otherwise": "A thin L opens up or tears along its screws",
+"source": "[Slant 3D](https://youtu.be/NLeTvSaPJIs)"
+},
+{
+"feature": "Rounded box corner",
+"put_it": "Same centre for the inside and outside curve",
+"because": "The wall keeps one thickness",
+"otherwise": "It gets thin exactly in the corner",
+"source": "reading"
+},
+{
+"feature": "Dovetail",
+"put_it": "Middle of the face, about a third of its width, corners slightly rounded. On a panel two per edge, the next edge crosswise",
+"because": "Solid walls on both sides hold it, only the slanted faces should touch",
+"otherwise": "The socket splits, or the corners bind first",
+"source": "[Send to Print](https://youtu.be/7WBL0AVpwrg), [Print N Repeat](https://youtu.be/fOFZ8MdYnHU); width: reading"
+},
+{
+"feature": "Edge on the print bed",
+"put_it": "Chamfer of about 0.5 mm",
+"because": "The first layer spreads",
+"otherwise": "The part does not sit flat",
+"source": "[Maker's Muse](https://youtu.be/KBkqJZ9JPc8)"
+},
+{
+"feature": "Tube on a flange",
+"put_it": "Widen it smoothly into the flange",
+"because": "The bending gets a longer way into the plate",
+"otherwise": "It cracks round the foot",
+"source": "reading"
+},
+{
+"feature": "Flexure beams",
+"put_it": "At the two outer edges, as long as possible, the same on both sides",
+"because": "Long beams have less stress, a pair moves straight",
+"otherwise": "Short ones crack, a single one tilts",
+"source": "[Stephen Duke](https://youtu.be/h3YcNqUmC-0) (length); layout: reading"
+},
+{
+"feature": "Rack for two jaws",
+"put_it": "On the centre line between two mirrored gears",
+"because": "Both jaws get the same push",
+"otherwise": "One jaw leads",
+"source": "[Macshay Creations](https://youtu.be/oGIzqg5BPuQ)"
+},
+{
+"feature": "Arm joint and arm foot",
+"put_it": "Joint held above and below, far apart. Foot spread well past the first joint",
+"because": "Height turns play into a small angle, and the stretched weight must stay inside the foot",
+"otherwise": "The tip droops, the arm tips over",
+"source": "reading"
+},
+{
+"feature": "Gears beside a wall",
+"put_it": "A small raised ring close to the shaft, so only the ring touches",
+"because": "Little drag near the axis",
+"otherwise": "Whole faces rub and jam",
+"source": "reading"
+},
+{
+"feature": "Link that carries weight",
+"put_it": "Deepest at the support or hub, thinner to the tip",
+"because": "The bending is highest at the support",
+"otherwise": "It cracks there, which happened to a test arm",
+"source": "[Michael Rechtin](https://youtu.be/G0DcM60lWSw) (the break); shape: reading"
+},
+{
+"feature": "Soft ribbed finger",
+"put_it": "Held only at its wide base",
+"because": "It wraps only if it can bend",
+"otherwise": "It acts like a stiff bar",
+"source": "reading"
+}
+]

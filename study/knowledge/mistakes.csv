@@ -1,0 +1,27 @@
+group,what_went_wrong,why,do_this_instead,source
+Layout,"Sensor sat in the right place, but its beams missed the walls",The beams pointed slightly up,"Draw the sensor's real view as a solid, with its tilt",[WRO2025-FE-StormsNGR](https://github.com/MoCsabi/WRO2025-FE-StormsNGR)
+Layout,Balance plan failed when a leg reached out; foot failed on a slope,"Tested in one pose, on a flat floor only",Check the worst pose and the worst ground,[James Bruton](https://youtu.be/5YPduEo7dU4)
+Layout,A pick arm carried its load past the robot's size limit,"Length was checked in the stowed pose, not while carrying (R)","Measure the outline in every pose, load included",Claude's own work
+Layout,Six-axis practice arm held only about 18 g,Reach was fixed before the payload was worked out,"Payload times reach first, then the servo, then the shape",Claude's own work
+Strength,One-piece bracket broke at its flange,Layers ran across the bend,Split it into flat plates bolted together,[ProtoDane Robotics](https://youtu.be/wTKuBBaz3QQ)
+Strength,Bracket broke when the arm hit itself,It was held at one end only,"Hold both ends, and add a hard stop",[Kevin Wood](https://youtu.be/JEkqOJ7GwSQ)
+Strength,Hook broke at its root,The inside corner was sharp,Round every inside corner that carries force,[Kody Rogers](https://youtu.be/C5PMA0Irozk)
+Strength,Printed crank and thin printed pins broke,Too little plastic across the layers (R),"Steel rod or pin for cranks, pivots and thin shafts",[carpentopod-v43](https://github.com/abbbe/carpentopod-v43)
+Strength,Upper link broke twice in the same place,The weak section stayed as it was (R),"Change the shape there, then look for the next weakest spot",[Aaed Musa](https://youtu.be/8s9TjRz01fo)
+Strength,Rails were lightened until they buckled,Material taken from the force path (R),"Lighten last, in the middle, never at the edges",[Spectrum3847](https://youtu.be/nsfsSpBtlAg)
+Turning force,Wheel hub slipped on its tube; wave part slipped after about 600 cycles,Held by friction alone (R),"Flat, key or cross pin on everything that turns under load",[Spectrum3847](https://youtu.be/z__6_5ReB0M); [3DprintedLife](https://youtu.be/Emvo3bLT-Z4)
+Turning force,D-shaped hole gave way before any gear tooth,Small plastic flat carried all the torque (R),"Metal hub or horn, or a longer and wider grip",[Maker's Muse](https://youtu.be/ooYEdAX9SnY)
+Turning force,"Cam snapped, and the disc shook","One disc, cam not held at both ends (R)","Two discs opposite each other, bearing at both cam ends",[James Bruton](https://youtu.be/tgEOpl880KM)
+Motion,"Shafts melted into their holes, closed gearbox jammed",Rubbing heat could not get out,"Bearing or bush at every fast shaft, openings in the housing",[Eugene Tkachenko](https://youtu.be/C4GuzKv-25U)
+Motion,Wide door jammed,Driven at one side only,"Drive both sides, or guide it over a long length",[Engineezy](https://youtu.be/qcKArylBdE0)
+Motion,Wheels wobbled after some use,Print-in-place steering wore out,Metal pin and a bearing where it turns all the time,[WRO2025_FE_ANTi](https://github.com/atakanersoy/WRO2025_FE_ANTi)
+Motion,"Plate shook into a belt, though CAD showed it clear",A model does not bend or shake,"Leave extra room beside belts and wheels, brace long plates",[Spectrum3847](https://youtu.be/z__6_5ReB0M)
+Motion,A gripper jaw needed the servo right to 1 degree,Long lever and hard pads turned a small error into a lost grip,"Test every pose at 3 degrees of error, use soft pads and a short lever",Claude's own work
+Fits,Plates shifted until the wheels stood crooked,Screw holes had 0.2 mm of play,"Locating step or pins, screws only clamp",[Clough42](https://youtu.be/g4hQ4XcZXJU)
+Fits,Insert pocket failed in the finished part,It was never tested alone,Print the pocket alone first,[RockoRobotics](https://youtu.be/7JmhKSYnfbo)
+Fits,Tyre ring slipped on its rim,Smooth fit without a lock (R),"Ribs, a lip or a groove as well as the tight fit",[3D-Files-for-RoboCup-Rescue-Line](https://github.com/giovipeg/3D-Files-for-RoboCup-Rescue-Line)
+Assembly,Late dovetail could not be slid in,An earlier part was already in the way,Walk through the build order again after every change,[Garage Engineering](https://youtu.be/LEkQY2H6_vs)
+Assembly,"Practice arm: servo could not go in, horn screws could not be reached, a yoke cut into the next link",Parts were drawn in place and never put together in order,"Slide every part in and push a driver to every screw, in the model",Claude's own work
+Checking,"An AI's own check passed 33 parts, and one had a loose piece",It trusted numbers and did not look,"Test for one connected solid, then look at each part and a cut",[Roborear](https://youtu.be/FhnlcznWAUo)
+Checking,Trial sketch: an M3 x 12 screw reached only 3 mm into its insert,Bar and gap were left out of the length,"Write the sum for every screw: all it passes through, plus the grip",Claude's own work
+Checking,"Trial line art held a sensor board by its edges, but only 1.5 mm of edge was free",The layout was drawn before the datasheet was read,Put datasheet sizes into the layout before the line art,Claude's own work

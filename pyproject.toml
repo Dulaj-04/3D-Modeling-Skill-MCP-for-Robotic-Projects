@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "robot-design-mcp"
+version = "0.2.0"
+description = "Let an AI agent, such as Claude, design robot parts in 3D: a skill and an MCP server built from studying 1,431 robotics designs."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Dulaj Wickramanayake" }]
+keywords = ["mcp", "cad", "robotics", "3d-printing", "robot-arm", "claude", "skill"]
+dependencies = ["mcp>=2,<3"]
+
+[project.optional-dependencies]
+# Measuring STL, OBJ and 3MF files.
+mesh = ["trimesh>=4", "numpy", "scipy", "networkx", "rtree", "lxml"]
+# STEP files too. This one is large (about 70 MB).
+step = ["robot-design-mcp[mesh]", "cadquery-ocp-novtk>=7.8"]
+dev = ["robot-design-mcp[mesh]", "pytest>=8"]
+
+[project.scripts]
+robot-design-mcp = "robot_design_mcp.server:main"
+
+[project.urls]
+Homepage = "https://github.com/Dulaj-04/3D-Modeling-Skill-MCP-for-Robotic-Projects"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/robot_design_mcp"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "README.md", "LICENSE", "tests"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

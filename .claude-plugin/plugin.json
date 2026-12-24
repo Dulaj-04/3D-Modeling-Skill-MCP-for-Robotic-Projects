@@ -1,0 +1,17 @@
+{
+  "name": "robot-design",
+  "version": "0.2.0",
+  "displayName": "3D Modeling Skill & MCP for Robotic Projects",
+  "description": "Let an AI agent, such as Claude, design robot parts in 3D: a skill and an MCP server built from studying 1,431 robotics designs.",
+  "author": { "name": "Dulaj Wickramanayake", "url": "https://github.com/Dulaj-04" },
+  "homepage": "https://github.com/Dulaj-04/3D-Modeling-Skill-MCP-for-Robotic-Projects",
+  "repository": "https://github.com/Dulaj-04/3D-Modeling-Skill-MCP-for-Robotic-Projects",
+  "license": "MIT",
+  "keywords": ["robotics", "cad", "3d-printing", "mcp"],
+  "mcpServers": {
+    "robot-design": {
+      "command": "uvx",
+      "args": ["--from", "${CLAUDE_PLUGIN_ROOT}[step]", "robot-design-mcp"]
+    }
+  }
+}

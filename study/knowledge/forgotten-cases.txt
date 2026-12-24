@@ -1,0 +1,9 @@
+# kind|cases people forget to mention
+Every part|Mounted the wrong way round: make it fit one way only, or both. Dropped on a corner. Printed on a worse printer: does a 0.2 mm error still assemble? One screw lost: does it still hold? The next version of the bought part is a little bigger
+Sensor mount|Knocked out of angle in a crash. Sees its own robot or the floor. Dust or sun on the lens. A swap without new calibration
+Enclosure|Cable pulled hard. Plug wider than its socket. Reset or boot button needed while closed. Battery swells or gets warm. A second board is added later. Wi-Fi antenna beside metal
+Chassis|Drives into a wall at full speed. Hangs on a step or ramp edge. Picked up by its weakest part. Heavier battery next month. Wheel comes off for cleaning
+Arm or joint|Power off at full reach: it falls. Servo zero is one tooth off. Somebody turns it by hand. Cable at both end positions. A heavier tool later
+Gripper|Object lies crooked, is wet or 3 mm bigger. Closes on nothing. Stalls while holding. Hits the floor first
+Wheel, gear or hub|Reverses suddenly. Slips on the shaft. Hair and grit in the teeth. Must come off without pulling on the motor
+Laser-cut part|Sheet is thicker than its label. Inside corners need relief for the cutter. Part mounted mirrored

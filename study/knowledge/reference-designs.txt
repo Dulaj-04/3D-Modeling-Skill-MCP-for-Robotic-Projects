@@ -1,0 +1,31 @@
+# kind|design name in the logs [owner]|what to look at
+Servo arm|roboarm6|loose sleeve as second pivot, so the screw can be tight
+Servo arm|SO-ARM100|the servo body is part of the link
+Stepper arm|PAROL6-Desktop-robot-arm|separate hard stops, lids over belts
+Stepper arm|BCN3D-Moveo|driven pulley is part of the link
+Gripper|ST3215-Servo-Gripper|steel rail guides, printed arms only push
+Gripper|Open-Gripper-mini|one pinion between two racks
+Gripper|mobile-robot-gripper|one geared base, a jaw for each object
+Hand or prosthetic|UnderActuated_prosthetic_hand|floating pulleys share one motor
+Hand or prosthetic|Grasp_Bionic_Hand|pads cast in a mould made from the finger
+Four legs|QBi_cad|horn one side, bearing the other, clear part numbers
+Four legs|pluto_cad|round motors held between ring plates on tubes
+Six legs|hexapod-robot [Akrobate]|skeleton, then envelopes, then parts
+Six legs|RDC-2026-Hexapod|knee moved by a bar, no servo in the shin
+Two legs or humanoid|Open_Duck_Mini|joints held on both sides, stand for setting zero
+Two legs or humanoid|poppy-humanoid|lattice links, forks round the servo
+Two legs or humanoid|coconuts|motors at the hip, belts and bars to the foot
+Wheeled base|LeKiwi|one hole grid on both decks
+Wheeled base|Roam-E|battery drawer, a carrier for each board
+Contest car|LazyGo_WRO2025|motor seat and axle bearing in one part
+Contest car|WRO2026_Future_Engineers [andreipopescufilimon]|circuit board is the chassis
+Rover|papaya-pathfinder|bar that averages both rockers
+Rover|kalman_robot|one joint housing repeated along the arm
+Gearbox or actuator|Anti-Backlash-Cycloidal-Actuator|split ring takes the play out
+Gearbox or actuator|QDD5010-Actuator|windows cool the motor, one thin output bearing
+Pan-tilt or turntable|Pan-Tilt-Mount|large printed ball bearing
+Pan-tilt or turntable|yapo-robot|small bearings as rollers round the rim
+Enclosure or shell|zana|quarters with inside flanges, no visible screws
+Enclosure or shell|robot-penguin|inner frame carries, shell only clips on
+Drone|Typhon|one key locks four equal arms
+Drone|3d-printed-fpv-drone-frame|inserts pressed in from the far side

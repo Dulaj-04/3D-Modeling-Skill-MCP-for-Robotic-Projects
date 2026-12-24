@@ -1,0 +1,386 @@
+﻿name,link,why_not_counted
+gait_rover,https://github.com/00REHAN/gait_rover,"CAD is written by dense scripts with own checks and hashes, strong signs of an AI model, taken out to be safe"
+CHAOX-CAR,https://github.com/01HACKER01/CHAOX-CAR,"car parts of the Hydrance car, already counted"
+robot-arm-6dof,https://github.com/953127307/robot-arm-6dof,"outside shapes only, joints are solid cylinders"
+wheeled_biped_robot,https://github.com/AakashBirla/wheeled_biped_robot,blocks redrawn from a video of another robot
+Pipe-Warehouse-Digital-Twin,https://github.com/abdulmumeen-abdullahi/Pipe-Warehouse-Digital-Twin,"a warehouse of pipes for simulation, not a robot"
+Robotics-For-Everyone,https://github.com/AbdulRahmannnnnn/Robotics-For-Everyone,"teaching examples, only two own shell parts"
+warehouse-robot,https://github.com/abel-gr/warehouse-robot,"arm parts of another maker, the rest are plain blocks"
+chotu-v2,https://github.com/abhipraja2019-droid/chotu-v2,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+hexapod-robot,https://github.com/abourdim/hexapod-robot,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+quadruped-robot,https://github.com/abourdim/quadruped-robot,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+Wafer-Handling-Robot-Simulator,https://github.com/Abyybeast/Wafer-Handling-Robot-Simulator,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+ACETeleop,https://github.com/ACETeleop/ACETeleop,"only simulation shapes of bought robots (Unitree, Franka, Ability Hand)"
+aquashell,https://github.com/adithya2204/aquashell,"one own hull, the rest are models from GrabCAD"
+ros2-mobile-manipulator-sorting,https://github.com/adithya2204/ros2-mobile-manipulator-sorting,"six simple own shapes for a simulation, no motors, screws or housings"
+Rocker-Bogie-CAD-Model,https://github.com/agarwal-dev/Rocker-Bogie-CAD-Model,"same shapes as two other projects, so it is a rebuilt lesson model"
+stewart-platform-6dof,https://github.com/ahmedaljafari/stewart-platform-6dof,"the maker says an AI model made the CAD, so learning from it would be circular"
+Sim2Real-5DOF-Arm,https://github.com/Albakatoshy/Sim2Real-5DOF-Arm,simple shapes with a common ready made claw
+Automatic-Suction-Powered-Wall-Climbing-Robot,https://github.com/albindavidc/Automatic-Suction-Powered-Wall-Climbing-Robot,"nine very simple parts, no complete robot"
+Design-trajectory-planning-and-control-of-a-3-axis-cartesian-robot,https://github.com/AliOmran88/Design-trajectory-planning-and-control-of-a-3-axis-cartesian-robot,nearly all parts are catalogue rail and post parts of a maker
+quadcopter,https://github.com/AndreasLindstenDev/quadcopter,fewer than 8 own parts once the propeller generator of another author is left out
+softsense,https://github.com/AndreNijman/softsense,"studied, but already counted in the competition study"
+high-five-robot,https://github.com/andrisgauracs/high-five-robot,"the maker says an AI model wrote the CAD, so learning from it would be circular"
+Robotic-Arm,https://github.com/Angelpele/Robotic-Arm,shapes and names match a widely shared printed arm lesson with changed base
+Robotic_arm_ros2,https://github.com/Animeshnayak05/Robotic_arm_ros2,"assembly with parts that go through each other and no fits, not a finished design"
+Ankit-kumar-singh-21JE0124-CAD,https://github.com/Ankitsingh4257/Ankit-kumar-singh-21JE0124-CAD,"outside shape of a delivery box, no real joints or motors"
+AML_MicroMouse_2024,https://github.com/anmh1205/AML_MicroMouse_2024,"almost only connector models, three own parts"
+RobotArcher,https://github.com/annajanenazarian/RobotArcher,mostly parts of a crossbow
+Bumper-Bot,https://github.com/AntoBrandi/Bumper-Bot,"two own plates only, the rest are bought parts"
+ardumower,https://github.com/Ardumower/ardumower,"opened files were mostly circuit board parts, only a few chassis plates"
+Modular-Universal-Jamming-Gripper,https://github.com/Arizona-Makers-Collective/Modular-Universal-Jamming-Gripper,fewer than 8 own parts
+Open-source-exoskeleton-OpenXo-,https://github.com/Arnith2/Open-source-exoskeleton-OpenXo-,"only bearing and rotor test pieces, no finished design"
+quadruped-robot-mechanical-design,https://github.com/Arwa-Ahmad100/quadruped-robot-mechanical-design,README says the CAD was made with an AI model in Fusion
+bipedal1-viewer,https://github.com/asadm/bipedal1-viewer,"a viewer published by script from another private project, a concept and not a finished design"
+EDITH-CAD,https://github.com/ashushirke2008/EDITH-CAD,"simple arm of the kind shown in tutorials, not finished"
+asimov-1,https://github.com/asimovinc/asimov-1,files are stored only as pointers (Git LFS) and could not be opened from here
+asimov-v0,https://github.com/asimovinc/asimov-v0,"only the eight simulator link shells could be opened, not the full assembly"
+servo-brake-actuator,https://github.com/AssaadMH/servo-brake-actuator,a single brake drum in several versions
+M2RA,https://github.com/aT-404/M2RA,"same files as another project, origin not stated"
+Spartan,https://github.com/attu0/Spartan,"mostly bought parts and board components, few own parts"
+wall_climbing-robot,https://github.com/Autonomous-Robotics-Lab-Team/wall_climbing-robot,only four merged link meshes
+spider-bot-8,https://github.com/awd1779/spider-bot-8,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+CANADARM-2-ROBOTIC-ARM,https://github.com/aysegullb/CANADARM-2-ROBOTIC-ARM,says itself it is a modelling exercise after a real space arm
+Solidworks-assesmbly,https://github.com/Ayushhhx/Solidworks-assesmbly,"general exercises, not a robot"
+bionic-prosthetic-hand,https://github.com/azizqa1/bionic-prosthetic-hand,"early prototype of plain cylinders, still in development"
+desk-robot-buddy,https://github.com/babanas331/desk-robot-buddy,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+Industrial_robots_matlab,https://github.com/Bakel-Bakel/Industrial_robots_matlab,"textbook arms (Stanford, Puma) drawn as simple blocks for a lesson"
+Mars-rover-using-ROCKER-BOGIE-MECHANISM-in-solidsworks,https://github.com/Balaji-vasan/Mars-rover-using-ROCKER-BOGIE-MECHANISM-in-solidsworks,"same shapes as two other projects, so it is a rebuilt lesson model"
+Quadruped-Robot-with-Wheels,https://github.com/BasselAbdelhaleem/Quadruped-Robot-with-Wheels,"Fusion 360 files only, can not be opened here"
+Robot_J4,https://github.com/Bastien-Gaffet/Robot_J4,"assembly is the BCN3D Moveo arm, already counted"
+SCARA-Arm,https://github.com/BCG0503/SCARA-Arm,"four own parts, the rest bought parts"
+berkeley-humanoid-lite-arm,https://github.com/berkeley-humanoids/berkeley-humanoid-lite-arm,"only simulation outer shells, no build parts"
+Toy-car-using-ros,https://github.com/bharadwaj-chukkala/Toy-car-using-ros,given course car from simple blocks
+Hybrid-VTOL-UAV-with-Custom-ESP32-Based-Flight-Control-System,https://github.com/bharat0408I/Hybrid-VTOL-UAV-with-Custom-ESP32-Based-Flight-Control-System,airframe is the MiniHawk by another maker
+5dof-robot-arm-,https://github.com/BhushanGatty/5dof-robot-arm-,"a changed version of a widely shared five axis arm, called practice by its maker"
+bitcraze-mechanics,https://github.com/bitcraze/bitcraze-mechanics,"a set of separate accessories, no complete design"
+Quadruped_CADs,https://github.com/BitsRobocon/Quadruped_CADs,collection of downloaded robots by other makers
+artly-dex-hand,https://github.com/Blue-Hill-Tech/artly-dex-hand,"outer shell and simulation shapes of a product, the drive is not included"
+flexhand,https://github.com/BoujeeEnjinia1701/flexhand,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+Mini-quad,https://github.com/brandonhill/Mini-quad,"code library, no finished parts came out"
+OpenRC,https://github.com/bryancostanich/OpenRC,"studied, but already counted in the model sites study"
+6-Axis-3D-Printed-Robot-Arm-with-Wolfrom-Gearboxes,https://github.com/Bryand02/6-Axis-3D-Printed-Robot-Arm-with-Wolfrom-Gearboxes,"only outside shapes, the real parts are not in the files"
+ERGOS-Dynamic-Humanoid-Platform,https://github.com/Bryanh002/ERGOS-Dynamic-Humanoid-Platform,files are stored only as pointers (Git LFS) and could not be opened from here
+Timsah,https://github.com/btu-rov/Timsah,"hull is a plain capsule and the frame is not in the files, the rest are motor and circuit parts"
+vanta-hexapod,https://github.com/Built-By-Gio/vanta-hexapod,"frame parts match H-0996, already counted there"
+Mochi,https://github.com/caititty/Mochi,"mostly studies and placeholder blocks, not a finished design"
+so101-toolchanger,https://github.com/chaseab/so101-toolchanger,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+aero-hand-open,https://github.com/Chestnut-Robotics/aero-hand-open,same hand as the Aero Hand Open copy already counted in round 1
+ExoModel,https://github.com/chimnonvuive/ExoModel,"simple blocks for a simulation, no real design"
+RC_3D-Printed_plane,https://github.com/ChiragKotian/RC_3D-Printed_plane,"fewer than 8 finished parts, several are only sketches"
+balance-robot,https://github.com/chrisdalke/balance-robot,"about 7 own parts, the rest are third-party models"
+sts3215-biped,https://github.com/chrisking1981/sts3215-biped,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+robak2,https://github.com/christianwiedemann/robak2,"parts of the RUDE car, already counted"
+desktop-robotic-arm,https://github.com/chumpal1/desktop-robotic-arm,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+Heavy-Duty-Quadcoptor,https://github.com/CODE-ROBO/Heavy-Duty-Quadcoptor,only arm and two plates are own parts
+RobotFactory,https://github.com/coelho97sc/RobotFactory,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+Arduino-Robotic-Arm-Automatic-Pickup,https://github.com/connorcqueen-lgtm/Arduino-Robotic-Arm-Automatic-Pickup,"made from another maker's shared arm, as its own text says"
+wireless-robotic-arm-arduino,https://github.com/costa-victor/wireless-robotic-arm-arduino,"changed copy of the EEZYbotARM design, already in the model sites study"
+Codex-Robot-Arm-Design,https://github.com/Dandelion-Engineering/Codex-Robot-Arm-Design,"the maker says an AI model designed it, so learning from it would be circular"
+tendra-hand,https://github.com/Danielloka/tendra-hand,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+tiger-robotics-mk2,https://github.com/DarkKing5/tiger-robotics-mk2,"part shapes and numbering match a widely shared printed arm (MK2), so it is a build of that one"
+Autonomous-Window-Cleaning-Robot,https://github.com/DASH-90/Autonomous-Window-Cleaning-Robot,folder of models downloaded from other makers
+Stewart-Platform-Head-Massager,https://github.com/daveydaid/Stewart-Platform-Head-Massager,only four simple own shapes
+drakkar,https://github.com/davidsanfal/drakkar,"unfinished, few own parts"
+Davood121-Black-Panther-Quad-EDF-VTOL,https://github.com/Davood121/Davood121-Black-Panther-Quad-EDF-VTOL,"CAD is written by dense scripts next to generated papers and pictures, strong signs of an AI model, taken out to be safe"
+Xbot,https://github.com/Davyrefss/Xbot,"one own chassis part, the rest are bought parts"
+sumobot-must-be-the-wind,https://github.com/dendenpixel/sumobot-must-be-the-wind,files are stored only as pointers (Git LFS) and could not be opened from here
+RL_SelfRisingRobot_StackForce,https://github.com/Deng-ge-open-source/RL_SelfRisingRobot_StackForce,only about 6 own parts could be opened
+SCOUT,https://github.com/DhruvJerald/SCOUT,files open but hold no usable solid shapes
+donkbot,https://github.com/dnkorte/donkbot,"only 6 real plates, variants of one plate"
+3DprintedDroneFrames,https://github.com/dongk99/3DprintedDroneFrames,a display model of a ship
+catcher-robot-arm,https://github.com/DoniVe174/catcher-robot-arm,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+hle-3000-modular-wing-architecture,https://github.com/ebrsiami/hle-3000-modular-wing-architecture,"only a wing, no complete aircraft"
+Robotic-Arm-project,https://github.com/eikahn922/Robotic-Arm-project,"arm not put together yet, the assembly has only servos and a borrowed gripper"
+CatFinder,https://github.com/ElectronicCats/CatFinder,only four own parts could be opened
+dagor_biped_hardware,https://github.com/elggem/dagor_biped_hardware,"based on the Open Dynamic Robot Initiative biped, counted there"
+5dof-robot-arm,https://github.com/Elie-14/5dof-robot-arm,same shapes as a widely shared five axis arm
+Quadraped-Robot,https://github.com/eluluke/Quadraped-Robot,"only the electronic chips could be opened, no robot parts"
+openarm_hardware,https://github.com/enactic/openarm_hardware,no design files in the repository itself
+Skaterbot,https://github.com/enghoff/Skaterbot,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+project-spidey-hexapod,https://github.com/EngineerAbdullahBinZafar/project-spidey-hexapod,"parts and pictures come from the Make Your Pet hexapod kit, not an own design"
+open-source-rover,https://github.com/ericjunkins/open-source-rover,mostly bought metal parts
+Robotic-Arm-CAD-Model,https://github.com/Eshwar-111/Robotic-Arm-CAD-Model,"outside shape of an arm, mostly solid inside"
+WindupToy,https://github.com/ettolman/WindupToy,"spring toy, not a robot"
+sarama,https://github.com/eufat/sarama,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+MicroDinosaur,https://github.com/eugenewang5425/MicroDinosaur,"changed version of another open robot, only its stand could be opened"
+classroom-exo,https://github.com/fabianjust/classroom-exo,"fewer than 8 own parts, the rest are circuit board parts"
+solar-curtain-robot,https://github.com/fabianwgl/solar-curtain-robot,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+bras_robot_kone,https://github.com/fadelhamid/bras_robot_kone,"only four different own links, outside shape"
+Stridemate_3D_files_IITH,https://github.com/falakpat3l/Stridemate_3D_files_IITH,mixed student files without one complete detailed design
+24-hour-robot-arm,https://github.com/farev/24-hour-robot-arm,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+MeteoJet,https://github.com/fc0076/MeteoJet,"a weather station, not a robot"
+Minisumo-Project,https://github.com/FerXxk/Minisumo-Project,"won a contest, but only three different own parts"
+DingoQuadrupedCAD,https://github.com/florian-rabis/DingoQuadrupedCAD,files are stored only as pointers (Git LFS) and could not be opened from here
+robot,https://github.com/fouber/robot,body adapted from a published figure by another maker
+Beni-E-ear,https://github.com/foursheepliu/Beni-E-ear,"one shell as own part, the rest are boards and motor"
+paraflex-gripper,https://github.com/FrederikHasecke/paraflex-gripper,"only about 5 own parts, the rest are SO-101 arm parts"
+RackBotGen3,https://github.com/freethought101/RackBotGen3,the opened design files are only bought parts
+twin-arm,https://github.com/FurkanByte/twin-arm,"CAD is written by scripts in a one step project, signs of an AI model, and the main file crashes the reader"
+masa-robotu,https://github.com/furkanvardar/masa-robotu,"table figure without moving joints, shell written by a script with own checks"
+qb12-boat,https://github.com/galis/qb12-boat,toy boat; the maker says the whole project was made with an AI coding assistant
+rack-flip-manipulator-adams,https://github.com/gan050816-dev/rack-flip-manipulator-adams,"simple motion model from boxes and library gears, only 4 parts could be opened"
+cakeai-arena,https://github.com/GeBondar/cakeai-arena,only 6 simple parts
+orca-hand-sim2real,https://github.com/George121380/orca-hand-sim2real,"only the tower part of another team's hand (ORCA), 8 parts and a test cube"
+Hexapod-Hardware,https://github.com/ggldnl/Hexapod-Hardware,"same hexapod as ggldnl/H-0996-Hardware, already counted in round 1"
+robotica_FREECAD,https://github.com/GiannaCasna/robotica_FREECAD,"course exercises such as a house, a cup and a star, not a robot"
+ar-bot-jimmy,https://github.com/gokselozgur5/ar-bot-jimmy,"CAD is code in a project with signs of an AI model, left out to be safe"
+3D_printed_drone,https://github.com/GustavoDenobi/3D_printed_drone,"too simple, bought parts are plain blocks"
+twin-boom-quadplane,https://github.com/gyumingim/twin-boom-quadplane,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+Tachikoma,https://github.com/hapx2yuki/Tachikoma,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+aerograsp-x1,https://github.com/harishsuresh9551-stack/aerograsp-x1,plain blocks with AI made pictures
+SCONE,https://github.com/hayward2007/SCONE,the design files could not be opened
+4-Axis-Color-Sorting-Robot,https://github.com/hdemirbas03/4-Axis-Color-Sorting-Robot,"few simple own parts, mostly bought ones"
+starling,https://github.com/heavy-oil1462/starling,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+lumo-desk-robot,https://github.com/heynoobdaddy/lumo-desk-robot,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+xev2-line-follower-3d-parts,https://github.com/huynhtriphat01-star/xev2-line-follower-3d-parts,"heights of the same shield, few real parts"
+berkeley-humanoid-lite-assets,https://github.com/HybridRobotics/berkeley-humanoid-lite-assets,the files gave no usable parts
+BigMax,https://github.com/ideometre/BigMax,most opened parts are other makers' sumo robot kits kept as documents
+innobot,https://github.com/inomech/innobot,"solid simulation shapes, not the parts to build"
+opensaint,https://github.com/input-inc/opensaint,files are stored only as pointers (Git LFS) and could not be opened from here
+ROV-1-PCB,https://github.com/IslamHUFE/ROV-1-PCB,only circuit parts and switches in 3D
+ESP32-Robotic-Hand,https://github.com/Iwetter/ESP32-Robotic-Hand,"unfinished, only one finger works so far"
+megadroid,https://github.com/jacob-rn-wallace/megadroid,"only test rigs for a force sensor are shared, no robot parts yet"
+burgers,https://github.com/JaisalJain/burgers,"its own agent instructions or README show that the CAD is made with an AI agent, so learning from it would be circular"
+rocker-bogie-rover,https://github.com/Jan5366x/rocker-bogie-rover,files are stored only as pointers (Git LFS) and could not be opened from here
+Desk-Roomba,https://github.com/jareddilley/Desk-Roomba,"based on the SMARS robot, few own parts"
+venom-combat-robot,https://github.com/jasser-bougatef/venom-combat-robot,"studied, but counted in the other studies"
+IoT-Based-Gesture-Recognition-Using-Robotic-Arm-Control-,https://github.com/JaswanthVadivelan/IoT-Based-Gesture-Recognition-Using-Robotic-Arm-Control-,same parts as a widely shared teaching arm by another maker
+wafer-transfer-robot,https://github.com/jbj7667/wafer-transfer-robot,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+yertle,https://github.com/Jerome-Graves/yertle,"body shell and frame come from SpotMicro, already counted through SpotMicroESP32"
+Active_spine_quadruped_robot_CAD,https://github.com/jianwei-liu93/Active_spine_quadruped_robot_CAD,"its own agent instructions or README show that the CAD is made with an AI agent, so learning from it would be circular"
+mobile-robot-gripper,https://github.com/jielirousui/mobile-robot-gripper,"studied, but already counted in the competition study"
+quadcopter,https://github.com/jitendraphand/quadcopter,"blocks from a script, parts float apart"
+robotics-kinematic-trajectory,https://github.com/jodiecollins/robotics-kinematic-trajectory,simple link shapes for a simulation
+robo-mordomo-diy,https://github.com/joefreire/robo-mordomo-diy,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+test-claude-in-mechanical-design,https://github.com/joengineer656/test-claude-in-mechanical-design,"the maker says an AI model made the design, so learning from it would be circular"
+Solid-Connections,https://github.com/John-A-Chen/Solid-Connections,"case of a measuring device, not a robot"
+Robot_Arm_4GDL,https://github.com/JuanGascaCalderon/Robot_Arm_4GDL,assembled from common ready made kit brackets
+MyOwn_hand,https://github.com/juanmrq95/MyOwn_hand,Raptor hand files of another project
+ISDN4000V-Introduction-to-AUV,https://github.com/julianmundelein-beep/ISDN4000V-Introduction-to-AUV,"only pipe clamps and claw pads, no robot body in 3D"
+Quadcopter,https://github.com/juliusbaechle/Quadcopter,"Autodesk Inventor files only, can not be opened here"
+visionpick-arm-s2,https://github.com/junhyeong1211/visionpick-arm-s2,"the maker says part shapes were changed with an AI model, so learning from it would be circular"
+NerfTank,https://github.com/Juntendo11/NerfTank,mix of downloaded designs
+Robot-Project-Pixel-DIY-Humanoid,https://github.com/Justin-Riekehof/Robot-Project-Pixel-DIY-Humanoid,"build of the Zeroth robot, many placeholder boxes"
+RoboticArm3D,https://github.com/K0LALA/RoboticArm3D,"unfinished: a gripper, a servo stand-in, screws and bearing test pieces, no arm"
+pip-bot,https://github.com/KanurkarPrateek/pip-bot,"parts come from one script in a two step project, signs of an AI model, left out to be safe"
+Krabot-Ground-Drone-six-legged-bot-Nuclear-Hazardous-Bot,https://github.com/Karansutradhar/Krabot-Ground-Drone-six-legged-bot-Nuclear-Hazardous-Bot,simple shapes for a simulation
+CerberusSolidworks,https://github.com/KDZ7/CerberusSolidworks,files are stored only as pointers (Git LFS) and could not be opened from here
+kevinbot_core,https://github.com/Kevinbot-Robotics/kevinbot_core,only circuit parts in 3D
+tdh7-robot-hand,https://github.com/kevinhaoaus/tdh7-robot-hand,"project scripts were written in an AI coding tool (its text names the Codex runtime), so its script made CAD is left out to be safe"
+Xunxi-S1,https://github.com/khakhasshi/Xunxi-S1,"mostly simplified blocks, could not be judged as real parts"
+AeroVison-Drone,https://github.com/King-Lewy/AeroVison-Drone,"frame of about 5 own parts, the rest is bought"
+6DOF-Rotary-Stewart-Motion-Simulator,https://github.com/knaufinator/6DOF-Rotary-Stewart-Motion-Simulator,only a plug and two bars are shared as design files
+3D-Printed-Prosthetic-Hand,https://github.com/krushnabothe0702-dot/3D-Printed-Prosthetic-Hand,"a resized build of the widely shared Phoenix hand, not an own design"
+arachne-18,https://github.com/KVR-CIBER/arachne-18,"CAD comes from a script and more than half of the checked commits are co-written by an AI model, taken out to be safe"
+custom_grip_v1,https://github.com/Laggus/custom_grip_v1,small idea model of 76 mm without motors or screws
+Advanced-Kinematics-of-Robotic-Arm,https://github.com/lamfur07/Advanced-Kinematics-of-Robotic-Arm,simple solid shapes for a calculation exercise
+3D-Printed-SCARA-Robot,https://github.com/Launchpadex/3D-Printed-SCARA-Robot,files are stored only as pointers (Git LFS) and could not be opened from here
+cad-cam-models,https://github.com/League-Robotics/cad-cam-models,"separate mounts and cases for a bought robot, no own robot"
+huebot_hardware,https://github.com/Leif-Rydenfalk/huebot_hardware,keeps the printed body of Pollen's Microduck
+micromouse,https://github.com/lime7git/micromouse,only encoder disks could be opened
+Wall-climbing-robot-graduation-project-,https://github.com/linqiugui/Wall-climbing-robot-graduation-project-,a common ready made mecanum cart model
+balance-bot,https://github.com/linzaixing/balance-bot,"parts do not fit in the shell (the servo stands outside the ball), not a finished design"
+home-robot,https://github.com/liorknafo/home-robot,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+CRAB-X,https://github.com/lkshaytyagi192/CRAB-X,"leg, frame and cover files are those of the open Sesame robot"
+Floyd-BDX-Biped,https://github.com/logant3/Floyd-BDX-Biped,"only plain boxes for collision are open here, not the design parts"
+3D-Printed-RC-Plane,https://github.com/lokpriyanth/3D-Printed-RC-Plane,too simple: servo mounts and engine mount left to the builder
+robotic-hand-mechanical-design,https://github.com/lorenzopen/robotic-hand-mechanical-design,"rebuild of a shop kit, and the files open to bought cylinders and screws"
+Parviz,https://github.com/m-esm/Parviz,"its own agent instructions or README show that the CAD is made with an AI agent, so learning from it would be circular"
+STAIR-CLIMBING-ROBOT,https://github.com/MAAZ345/STAIR-CLIMBING-ROBOT,"same CAD as zaaynn123/Stair-Climbing-Robot, counted once"
+MFC,https://github.com/malachibazar/MFC,"its own agent instructions or README show that the CAD is made with an AI agent, so learning from it would be circular"
+MC-dex-hand,https://github.com/Manual-AI/MC-dex-hand,"the design files are only stored as pointers, nothing could be opened"
+Robotic-Gripper-Project,https://github.com/marlyn13-cloud/Robotic-Gripper-Project,its text says it uses the RobotGeek gripper by others
+Wall-Climbing-Robot,https://github.com/marsiitr/Wall-Climbing-Robot,"only one own frame and few plain parts, main shapes are bought models"
+ArmRoboCAD,https://github.com/Masterchief-07/ArmRoboCAD,"only four own brackets, the rest is a bought servo"
+Hand,https://github.com/MasterofMasters974/Hand,one finger in several versions
+Jensen-prosthetics,https://github.com/Matheussoranco/Jensen-prosthetics,hand cover by another maker plus bought parts
+minipro-4dof-robot-arm,https://github.com/maxmerida77/minipro-4dof-robot-arm,"its own agent instructions or README show that the CAD is made with an AI agent, so learning from it would be circular"
+ATLAS,https://github.com/md-sazzad-eee/ATLAS,"own shapes are plain boxes, the rest are circuit parts"
+ros2-diffdrive-robot-fusion360-cad,https://github.com/med-yassine-ben-salah/ros2-diffdrive-robot-fusion360-cad,"its own agent instructions or README show that the CAD is made with an AI agent, so learning from it would be circular"
+gulamannen-reference-humanoids,https://github.com/mehrdad-Farimani/gulamannen-reference-humanoids,"proportion dummy for simulation, with hands copied from AmazingHand"
+robot-arm-onshape-assembly,https://github.com/meshari-n0/robot-arm-onshape-assembly,its text says the parts are public ones by others
+moss,https://github.com/metrox-eth/moss,"few own parts, the arm is a changed SO-101"
+hexapod,https://github.com/MH0386/hexapod,parts match a widely shared open hexapod by another maker
+Rocker-Bogie-Mechanism-Autonomous-Robotics,https://github.com/mihaelanikolova-git/Rocker-Bogie-Mechanism-Autonomous-Robotics,"same shapes as two other projects, so it is a rebuilt lesson model"
+SENNEP-V2,https://github.com/MikkelBlom/SENNEP-V2,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+Stewart-Platform,https://github.com/mlayek21/Stewart-Platform,"simulation model of plain solid shapes, not made for building"
+Mobile-Robot-development-platform,https://github.com/mohamed-keshk/Mobile-Robot-development-platform,only circuit boards could be opened
+RoboRumble-Sumo-Robot,https://github.com/mohammad-abed12/RoboRumble-Sumo-Robot,box and plate only
+Quadruped-Spider-Robots,https://github.com/mohammadbrd/Quadruped-Spider-Robots,almost all files are board parts and servos
+onx-desk-robot,https://github.com/moheshmohan/onx-desk-robot,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+takto-one,https://github.com/molanocortes/takto-one,"licence reserves commercial data mining and AI training, so left out to be safe"
+Magnus-Hikaru-Chess-Robots,https://github.com/Momad-Y/Magnus-Hikaru-Chess-Robots,arm files have the names and shapes of a widely shared teaching arm by another maker
+Hand-Gestures-Controlled-Robotic-Arm-using-ESP-NOW,https://github.com/Mouliesankaran/Hand-Gestures-Controlled-Robotic-Arm-using-ESP-NOW,same parts as a widely shared teaching arm by another maker
+SUMAKER-2,https://github.com/movich4/SUMAKER-2,"studied, but counted in the other studies"
+My_Bionic_hand_project,https://github.com/MrNanliu/My_Bionic_hand_project,built on the Aero Hand Open files
+MimicArm,https://github.com/MuhammadSeyam/MimicArm,parts are the InMoov forearm and hand files
+Origin,https://github.com/My-user04/Origin,"bought joint motor, own parts could not be opened"
+CRAWL,https://github.com/myCodeWorksSometimes/CRAWL,changed version of a hexapod by another maker
+InMoov,https://github.com/MyRobotLab/InMoov,no design files found; InMoov is also already in the model-sites list
+Wifi-RC-Car,https://github.com/nab9644-boop/Wifi-RC-Car,very simple parts in mixed scales
+Robotic-Arm,https://github.com/naman2024a6r047/Robotic-Arm,its text says the arm follows an assembly guide by another designer not named
+open-source-rover,https://github.com/nasa-jpl/open-source-rover,"the opened files were almost all circuit board components, not the rover's own parts"
+CerberusSolidworks,https://github.com/ndkimdavy/CerberusSolidworks,files are stored only as pointers (Git LFS) and could not be opened
+neoracer-hardware-files,https://github.com/Neobotics-Foundation-Inc/neoracer-hardware-files,files are stored only as pointers (Git LFS) and could not be opened from here
+stair_robot_3DModels,https://github.com/nguyen37/stair_robot_3DModels,"only three own shapes, the rest are bought motors"
+CemaniHomesteadRobot,https://github.com/nicedreamzapp/CemaniHomesteadRobot,"most opened files are bought motors and driver boards, few own parts"
+thenar-arms,https://github.com/nickthelegend/thenar-arms,changed version of the SO-101 arm
+thenar-jx1,https://github.com/nickthelegend/thenar-jx1,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+rex-models,https://github.com/nicrusso7/rex-models,"body from another SpotMicro type dog, arm from Poppy, instruments from NASA"
+rc-car,https://github.com/nielsbosmans87/rc-car,few very simple parts
+drone,https://github.com/NielsN5/drone,"only the arm is an own design, the rest of the frame is credited to another maker"
+RoboTracer,https://github.com/NOXUSTIC/RoboTracer,"about 7 own parts, the rest are circuit board parts; its fan and frame were read for lessons"
+spider-robot,https://github.com/nsumia/spider-robot,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+uw-quadruped-cad,https://github.com/ntnu-arl/uw-quadruped-cad,its SolidWorks parts store no shape that could be read here (saved without display data)
+CanSat,https://github.com/Ohara124c41/CanSat,"fewer than 8 own parts, the rest is a bought servo"
+crab_hexapod,https://github.com/ohmyidea/crab_hexapod,"only four different own parts, shapes for simulation"
+volition,https://github.com/OjasMishra32/volition,idea study with parts that hold no usable sizes
+flix,https://github.com/okalachev/flix,a drone frame of only two own parts
+Tengen-Robotics,https://github.com/OliverBenz/Tengen-Robotics,"its own agent instructions or README show that the CAD is made with an AI agent, so learning from it would be circular"
+micromouse,https://github.com/opatiny/micromouse,the robot itself is one circuit board; the shared shapes are mostly maze posts and bought parts
+Prosthetic-Hands,https://github.com/OpenBionics/Prosthetic-Hands,"studied, but already counted in the competition study"
+sp140-hardware,https://github.com/openppg/sp140-hardware,"a paramotor that carries a person, not a robot or drone"
+Conveyor_Belt_System,https://github.com/Ossairy/Conveyor_Belt_System,"conveyor, not a robot"
+RobotArm,https://github.com/OxRAMSociety/RobotArm,"arm is the BCN3D Moveo and RBX1 design, the own files are chess pieces"
+pathon_opensource,https://github.com/PathOn-AI/pathon_opensource,collection of add ons and copies for other makers' robots
+crazyflie-CAD,https://github.com/peteflorence/crazyflie-CAD,"fewer than 8 own parts, a bought drone with a cage"
+rc_hydroplane,https://github.com/petiaccja/rc_hydroplane,"Autodesk Inventor files only, can not be opened here"
+LinearActuator,https://github.com/pllagunos/LinearActuator,mostly bought parts
+poppy-ergo-jr,https://github.com/poppy-project/poppy-ergo-jr,"the design files are only stored as pointers, nothing could be opened"
+poppy-torso,https://github.com/poppy-project/poppy-torso,"print files not reachable, only simulation shapes"
+CAD-Arm,https://github.com/Pranabsssssss/CAD-Arm,too few own parts besides servos and sensors
+drillbotics-gripper,https://github.com/Pratsss24/drillbotics-gripper,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+mushr_cad,https://github.com/prl-mushr/mushr_cad,picture shapes over a bought car chassis
+jansen-walker,https://github.com/Project-Olivaw/jansen-walker,repository holds the prompt with which an AI model built the CAD in Fusion
+Open-Humanoid-180,https://github.com/ProMineGG/Open-Humanoid-180,"only bought motors, boards and connectors are modeled, no robot parts yet"
+robot-actuators,https://github.com/punkfab/robot-actuators,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+3D_Printed_2_Fingers_Gripper,https://github.com/qiangwang-academic/3D_Printed_2_Fingers_Gripper,"shares its main parts with wheelbot-tech/My_Gripper, already counted"
+robotics-control-and-simulations,https://github.com/QUaSAr-33/robotics-control-and-simulations,"one swinging arm test stand with few own parts, not a robot"
+ros2-rover,https://github.com/rampuriajainam/ros2-rover,"the shapes come from another project it says it is based on, plus terrain for simulation"
+robot_prototype_3D_sourcecode,https://github.com/ranboy12/robot_prototype_3D_sourcecode,table figure without moving joints
+Bionic-Hand-Mano-Bi-nica---2019,https://github.com/RaulBlancoGonzalez/Bionic-Hand-Mano-Bi-nica---2019,follows a well known flexible joint hand of another author
+Robotics-CAD,https://github.com/raxl112/Robotics-CAD,almost all parts are TETRIX and Actobotics kit parts
+bmw-e36-rc-car,https://github.com/redissichehine-creator/bmw-e36-rc-car,mix of downloaded designs
+MOTUS,https://github.com/RitiCoding/MOTUS,none of its 47 SolidWorks files could be read here
+Wemos-RC-Track-Tank,https://github.com/rizkyfad70/Wemos-RC-Track-Tank,chassis and tracks are a published tank platform by another maker
+wall-climber,https://github.com/robomechanics/wall-climber,only two drive units shared as merged shapes
+SO-ARM100-101-102-Parallel-Gripper,https://github.com/roboninecom/SO-ARM100-101-102-Parallel-Gripper,"the same gripper is part of roboninecom/SO-ARM102, already counted"
+Vibe-Coded-Robot-Arm-Claude-Codex-FreeCAD,https://github.com/RoboticsExpert1/Vibe-Coded-Robot-Arm-Claude-Codex-FreeCAD,"the maker says AI models drove the CAD, so learning from it would be circular"
+mobile_robotics_3D_printing,https://github.com/Robotisim/mobile_robotics_3D_printing,"mostly bought parts, few own parts"
+hd20,https://github.com/robrotics/hd20,"same design family as hdp30, counted once"
+nova-robot,https://github.com/ronmart17/nova-robot,"most opened shapes are circuit board parts, about 7 own printed parts"
+Continuum-Robotic-Arm,https://github.com/roosterbrown14/Continuum-Robotic-Arm,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+hexapod-spider-public,https://github.com/roystars-04r/hexapod-spider-public,"parts are written by a script together with generated manuals, signs of an AI model, left out to be safe"
+SMC_End_Effector_Prototype,https://github.com/rparak/SMC_End_Effector_Prototype,mostly bought vacuum parts with few own blocks
+chess-robot,https://github.com/rpd123/chess-robot,gripper parts of several other makers
+BactoBot,https://github.com/rubaiyattasnim/BactoBot,"fewer than 8 own parts, main files are only pointers"
+Intro-to-Robotics-A3,https://github.com/RubenVera13/Intro-to-Robotics-A3,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+submarine,https://github.com/ryan-wlr/submarine,a few plates and blocks without a clear robot
+THING,https://github.com/s0415j/THING,files are stored only as pointers (Git LFS) and could not be opened from here
+Onshape_To_robot,https://github.com/saadkarim754/Onshape_To_robot,simple blocks and bars without real joints
+ROBOTIC-ARM,https://github.com/saimanishthammishetty/ROBOTIC-ARM,claw and gear parts are those of the widely shared EEZYbotARM
+kinematic-box-transport-mechanism,https://github.com/saimanohar-kv/kinematic-box-transport-mechanism,"a conveyor mechanism from a course, not a robot"
+VLNs_Team_GraviPower,https://github.com/salmandaher/VLNs_Team_GraviPower,"energy storage machine with a falling weight, not a robot"
+quadruped,https://github.com/salt4king/quadruped,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+IRoCU-2024-ISRO-Rover,https://github.com/samim-robotix/IRoCU-2024-ISRO-Rover,"gripper and arm files are from other makers, few own parts"
+Ball_Balancing_Robot,https://github.com/SamutourR115/Ball_Balancing_Robot,"its text says an AI model helped with the linkage design and checked the CAD, so learning from it would be circular"
+tensegrity-robot-mechanical-design,https://github.com/SamWongC/tensegrity-robot-mechanical-design,files are stored only as pointers (Git LFS) and could not be opened
+ROS-Robot-Hardware,https://github.com/samyarsadat/ROS-Robot-Hardware,"only circuit boards are in 3D here, chassis files could not be used"
+Team9-Robot,https://github.com/sarvan13/Team9-Robot,"studied, but already counted in the competition study"
+Autonomous-Sumo-Robot-System,https://github.com/sasa262006/Autonomous-Sumo-Robot-System,"studied, but counted in the other studies"
+Robotic-Arm,https://github.com/saxojeblin/Robotic-Arm,redrawn from a widely shared teaching arm by another maker
+Nafsan-Humanoid-R1,https://github.com/sayem72936/Nafsan-Humanoid-R1,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+Nafsan-Humanoid-R1-ESP32,https://github.com/sayem72936/Nafsan-Humanoid-R1-ESP32,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+Nafsan-MARS-R1-microbit,https://github.com/sayem72936/Nafsan-MARS-R1-microbit,the CAD is Python code whose commits name an AI model as co-author
+Nafsan-Robotics-R1,https://github.com/sayem72936/Nafsan-Robotics-R1,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+Nafsan-Spider-V1,https://github.com/sayem72936/Nafsan-Spider-V1,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+Nafsan-Spider-V1-ESP32,https://github.com/sayem72936/Nafsan-Spider-V1-ESP32,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+2018_3D_Prosthetic_Arm,https://github.com/sayyes304/2018_3D_Prosthetic_Arm,parts of InMoov and another open hand put together
+URC-CAD,https://github.com/sbroboticsteam/URC-CAD,most files are only pointers
+forcair,https://github.com/SebE585/forcair,"CAD is written by a script with an AI made picture, parts do not touch each other"
+pneumatic-vacuum-gripper,https://github.com/Senki16/pneumatic-vacuum-gripper,almost only bought air parts
+IRB-Industrial-Robot-CAD-Model-SolidWorks,https://github.com/sereneasclouds/IRB-Industrial-Robot-CAD-Model-SolidWorks,"outside shape of an industrial arm, solid inside"
+strido,https://github.com/sftwrk/strido,"body and legs are Yertle's own files, which go back to SpotMicro, already counted"
+Line-Follower-Robot-PID-Control,https://github.com/Shamekh21/Line-Follower-Robot-PID-Control,only the chassis plate is an own part
+Project-Spider-Robot,https://github.com/shashikant-io/Project-Spider-Robot,parts of a widely shared four legged robot by another maker
+rocko,https://github.com/shawbicc/rocko,"about 7 own parts, the rest is servo models"
+desk-companion-bot,https://github.com/shotah/desk-companion-bot,"the project rules say an AI model draws the geometry, so learning from it would be circular"
+RC-Car,https://github.com/shubhamp2007/RC-Car,fewer than 8 own parts
+rc-car-project,https://github.com/shubhmp1/rc-car-project,versions of only a few parts
+Arduino-powered-quadruped-with-12-servo-driven,https://github.com/sidm145/Arduino-powered-quadruped-with-12-servo-driven,parts of a widely shared four legged robot by another maker
+Wuji-Quartet,https://github.com/simonkruelle/Wuji-Quartet,mounts for a bought robot hand
+Autonomous-Chassis,https://github.com/SivakumarThirumurugan/Autonomous-Chassis,"only wheel and steering knuckle can be opened, chassis file is missing"
+3D-Printed-Prosthetic-Arm,https://github.com/Sky-Nik/3D-Printed-Prosthetic-Arm,parts are the InMoov forearm and hand files
+foc-wheel-legged-robot,https://github.com/Skythinker616/foc-wheel-legged-robot,"opened files are nearly all bought parts (motors, boards, screws)"
+open-prosthetics-collective,https://github.com/sohanalevoor/open-prosthetics-collective,"mostly files of the well known Phoenix hand by others, own parts are early tests"
+SwiftPicker-2DOFArm,https://github.com/solonso/SwiftPicker-2DOFArm,simple study arm without motors or screws
+PAR6-Collaborative-Robot-Arm,https://github.com/Source-Robotics/PAR6-Collaborative-Robot-Arm,shares parts with PAROL6 from the same maker
+Rover,https://github.com/Squeack/Rover,only the hand controller case is there
+trojan-robot,https://github.com/srtkio/trojan-robot,a changed version of the open Sesame robot
+yamper,https://github.com/SSoggyTacoMan/yamper,"only one of 22 files usable, no robot body"
+OREO-robot_dog,https://github.com/stairmoss/OREO-robot_dog,SpotMicro type frame from another maker
+6-DOF-Robotic-Arm,https://github.com/StefanHoria/6-DOF-Robotic-Arm,"outside shapes only, joints are solid pipe pieces"
+Lawn-mower-robot,https://github.com/steger123/Lawn-mower-robot,only circuit board component models
+Mobile-Robot-Components-Fusion360,https://github.com/steveerobotclubsmt-create/Mobile-Robot-Components-Fusion360,"models of bought parts, no robot"
+Robotic-Arm,https://github.com/sumit515/Robotic-Arm,same parts as a widely shared teaching arm by another maker
+SRM-Bi-Pedal-Robot,https://github.com/SuperRadMaker/SRM-Bi-Pedal-Robot,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+Roctara,https://github.com/suryak26/Roctara,"assembly shows only boxes, and just three plates can be opened"
+Engineering-Designs,https://github.com/sway-r/Engineering-Designs,"parts of several different projects, no complete robot"
+ssnake,https://github.com/swindonmakers/ssnake,only one real part could be opened
+prosthetic-arm,https://github.com/swo30/prosthetic-arm,only 2 own parts besides a body dummy
+zero-robot,https://github.com/Syedirshathali/zero-robot,"a posable desk figure with a screen, no moving drive"
+hexapod,https://github.com/system-logic/hexapod,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+3D-Printed-Prosthetic-Arm,https://github.com/szoghi/3D-Printed-Prosthetic-Arm,a solid hand shape and bought parts only
+we-r24-arm-upgrade,https://github.com/tan200224/we-r24-arm-upgrade,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+ted-gooseby,https://github.com/TarunTomar122/ted-gooseby,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+nomios,https://github.com/teddyprendergast-pixel/nomios,"unfinished, several parts are empty boxes"
+4DOF-3D-Printed-Robotic-Arm,https://github.com/TehseenHasan/4DOF-3D-Printed-Robotic-Arm,print files of another maker's arm
+3D-printed_Myo-electric-prosthetic-hand,https://github.com/TheForgotensoul/3D-printed_Myo-electric-prosthetic-hand,built from another maker's open arm design
+ultra-spinne,https://github.com/ThePyth0nKid/ultra-spinne,"built on the H-0996 hexapod parts, already counted there"
+RoboticHand,https://github.com/TheTechTiger/RoboticHand,"same files as another project, origin not stated"
+fred,https://github.com/thomashiemstra/fred,simulation shapes only
+Bimanual-wall-climbing-robot,https://github.com/Thuong180702/Bimanual-wall-climbing-robot,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+mechanics,https://github.com/TIGERs-Mannheim/mechanics,"studied, but already counted in the competition study"
+Microver,https://github.com/Tim4769/Microver,files are stored only as pointers (Git LFS) and could not be opened from here
+freecad-mcp-demo,https://github.com/tmdoi/freecad-mcp-demo,"its own agent instructions or README show that the CAD is made with an AI agent, so learning from it would be circular"
+Bertram_Robot_Arm,https://github.com/Toglefritz/Bertram_Robot_Arm,derivative of BCN3D Moveo (same part shapes and names)
+biped-robot,https://github.com/tomwhipple/biped-robot,"only bought parts and circuit board models, no robot parts"
+Quadruped-II,https://github.com/ToolKnox/Quadruped-II,forked from the Stanford Pupper and Notspot robots; the shared shapes are simulation shapes
+Arduino-Robotic-Arm,https://github.com/Toomas633/Arduino-Robotic-Arm,same parts as a widely shared teaching arm by another maker
+topology-optimized-robot-arm,https://github.com/TrevorPeters0n/topology-optimized-robot-arm,"the maker says the whole design was made by an AI model, so learning from it would be circular"
+arduino-cpp-kittybot,https://github.com/tscholze/arduino-cpp-kittybot,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+fpv-supercar,https://github.com/tsotne01/fpv-supercar,"the CAD is Python code whose commits name an AI model as co-author, so learning from it would be circular"
+ECE-1000-Robotic-Arm,https://github.com/ttobias28/ECE-1000-Robotic-Arm,parts carry the names of the widely shared EEZYbotARM
+Arm,https://github.com/UBC-Snowbots/Arm,"studied, but already counted in the competition study"
+RoverBuddy-X1,https://github.com/Umair-Coder124/RoverBuddy-X1,"mostly plain placeholder blocks, not finished parts"
+upkie_parts,https://github.com/upkie/upkie_parts,files are stored only as pointers (Git LFS) and could not be opened from here
+RC_Tank,https://github.com/UTBMUnitec/RC_Tank,only one own file could be opened
+lasius,https://github.com/vern-da-coda/lasius,"its own agent instructions or README show that the CAD is made with an AI agent, so learning from it would be circular"
+Rover-VR1,https://github.com/viamrobotics/Rover-VR1,mostly bought parts
+Viam-Rover-2,https://github.com/viamrobotics/Viam-Rover-2,two plates and many bought parts
+reaction-wheel-monowheel,https://github.com/vigol2025/reaction-wheel-monowheel,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+EXO-Forge-Studio,https://github.com/VIONWILLIAMS/EXO-Forge-Studio,"its own agent instructions or README show that the CAD is made with an AI agent, so learning from it would be circular"
+br-robot-vision-5dof-internship,https://github.com/vuphamducvan/br-robot-vision-5dof-internship,parts of a widely shared teaching arm by another maker
+kool-robot-open,https://github.com/wanchalerml/kool-robot-open,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+5-Inch-6S-Racing-Drone,https://github.com/whosthedoctor/5-Inch-6S-Racing-Drone,"the frame itself is not in the files, only cases and camera parts"
+robotics-practice-labs,https://github.com/wuuwuu26/robotics-practice-labs,course arm made of solid cylinders and bars
+Notos,https://github.com/XasWorks/Notos,"studied, but already counted in the competition study"
+SO-ARM103_Unseen_Hand,https://github.com/xlistenz/SO-ARM103_Unseen_Hand,built on copies of SO-101 and SO-102 parts
+spider_robot,https://github.com/xujesse1988-ship-it/spider_robot,body and legs from the MakeYourPet hexapod
+SCARA_Parallel,https://github.com/Yangtao123droid/SCARA_Parallel,"mostly tubes, bars and screws"
+YanGu-F11-Robot,https://github.com/YanGu-Beijing/YanGu-F11-Robot,files are stored only as pointers (Git LFS) and could not be opened from here
+stackchan-strider,https://github.com/Yeq6X/stackchan-strider,"the CAD is made by code and its history names an AI model as co-author, so learning from it would be circular"
+3d-printed-Cycloidal-Drive-Actuator-23-1,https://github.com/Yeyint-27/3d-printed-Cycloidal-Drive-Actuator-23-1,fewer than 8 own parts
+Planner-robot-,https://github.com/yonatantamiru65-tech/Planner-robot-,"two different simple links, no motors or screws"
+robotic-arm-control,https://github.com/ysdinesh31/robotic-arm-control,same parts as a widely shared teaching arm by another maker
+CanSat_EDF_Rocket_with_ATmega128,https://github.com/Yuchan-00/CanSat_EDF_Rocket_with_ATmega128,"a rocket, not a robot"
+3d-printed-dynamixel-gripper,https://github.com/yuki-inaho/3d-printed-dynamixel-gripper,most opened files sit in a references folder and belong to other projects
+roboArm,https://github.com/Z-billi/roboArm,"only 6 files opened, below the 8-part bar"
+RC_WheelLeg,https://github.com/zeitvex/RC_WheelLeg,"studied, but already counted in the competition study"
+zeroth-bot,https://github.com/zeroth-robotics/zeroth-bot,no design files in the repository itself
+roborigo-hardware,https://github.com/ZerothRobot/roborigo-hardware,half of the files are empty when opened
+Multi-Finger-Dexterous-Manipulator,https://github.com/zhangdong-cheku/Multi-Finger-Dexterous-Manipulator,"its finger parts are the AmazingHand parts, already counted there"
+unitree-go-m8010-6-diy-6axis-robot-arm,https://github.com/zhaowuc/unitree-go-m8010-6-diy-6axis-robot-arm,"opened link files are mostly plain collision shapes, not the real parts"
+Mechanics,https://github.com/ZJUNlict/Mechanics,"good design, but already counted in the competition study"
+RS_modulary_exoskeleton,https://github.com/ZUST-7Lab/RS_modulary_exoskeleton,fewer than 8 own parts apart from size versions

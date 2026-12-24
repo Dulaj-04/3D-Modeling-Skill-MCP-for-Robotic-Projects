@@ -1,0 +1,9 @@
+# shape|why it looks like that (all Claude's reading of the shape)|use it when|seen in
+Curved or offset arm link|It leaves room to fold close to the base, or to clear a hub at full travel|A straight link hits something at one end of the movement|YASKAWA Robot No. MPL80II@@, MotoMINI@@, PincOpen@@
+Waisted link, thick only at the joints|Screws and bearings need plastic there, the middle carries less|The link is long or moves fast|I2RT YAM@@, Hsiwu@@
+Curved slot|One straight push gives every finger the same path|One motor must drive several parts alike|ultrasonic-six-claw@@
+Curved rail as a joint|The turning axis can sit where no motor fits|The axis runs through a body or another part|HOPEJr@@
+Round foot|It rolls over the ground, so the leg needs fewer motors|A small walker|MicroDuckling@@
+Curved spokes or fingers|They bend evenly instead of cracking at one spot, so no hinge or spring is needed|Something must give way or grip softly|3D-Files-for-RoboCup-Rescue-Line@@, cdfr-2027@@
+Rounded body corners|They slide off posts and walls|The robot drives through tight places|Airborne_Rescue_Line_2025@@
+45 degree slopes and pointed holes|The printer needs no supports there|Any overhang, or a hole lying on its side|Maker's Muse@SBHHwid7DWM, AlexGyver@Tvy8dkh3nPI

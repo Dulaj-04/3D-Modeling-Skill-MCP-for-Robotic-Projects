@@ -1,0 +1,50 @@
+[
+{
+"shape": "Curved or offset arm link",
+"why": "It leaves room to fold close to the base, or to clear a hub at full travel",
+"use_when": "A straight link hits something at one end of the movement",
+"seen_in": "YASKAWA Robot No. MPL80II, MotoMINI, PincOpen"
+},
+{
+"shape": "Waisted link, thick only at the joints",
+"why": "Screws and bearings need plastic there, the middle carries less",
+"use_when": "The link is long or moves fast",
+"seen_in": "I2RT YAM, Hsiwu"
+},
+{
+"shape": "Curved slot",
+"why": "One straight push gives every finger the same path",
+"use_when": "One motor must drive several parts alike",
+"seen_in": "ultrasonic-six-claw"
+},
+{
+"shape": "Curved rail as a joint",
+"why": "The turning axis can sit where no motor fits",
+"use_when": "The axis runs through a body or another part",
+"seen_in": "HOPEJr"
+},
+{
+"shape": "Round foot",
+"why": "It rolls over the ground, so the leg needs fewer motors",
+"use_when": "A small walker",
+"seen_in": "MicroDuckling"
+},
+{
+"shape": "Curved spokes or fingers",
+"why": "They bend evenly instead of cracking at one spot, so no hinge or spring is needed",
+"use_when": "Something must give way or grip softly",
+"seen_in": "3D-Files-for-RoboCup-Rescue-Line, cdfr-2027"
+},
+{
+"shape": "Rounded body corners",
+"why": "They slide off posts and walls",
+"use_when": "The robot drives through tight places",
+"seen_in": "Airborne_Rescue_Line_2025"
+},
+{
+"shape": "45 degree slopes and pointed holes",
+"why": "The printer needs no supports there",
+"use_when": "Any overhang, or a hole lying on its side",
+"seen_in": "Maker's Muse, AlexGyver"
+}
+]

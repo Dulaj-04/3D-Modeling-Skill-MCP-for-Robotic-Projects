@@ -1,0 +1,184 @@
+[
+{
+"kind": "Layout",
+"went_wrong": "Sensor sat in the right place, but its beams missed the walls",
+"why": "The beams pointed slightly up",
+"do_this": "Draw the sensor's real view as a solid, with its tilt",
+"source": "[WRO2025-FE-StormsNGR](https://github.com/MoCsabi/WRO2025-FE-StormsNGR)"
+},
+{
+"kind": "Layout",
+"went_wrong": "Balance plan failed when a leg reached out; foot failed on a slope",
+"why": "Tested in one pose, on a flat floor only",
+"do_this": "Check the worst pose and the worst ground",
+"source": "[James Bruton](https://youtu.be/5YPduEo7dU4)"
+},
+{
+"kind": "Layout",
+"went_wrong": "A pick arm carried its load past the robot's size limit",
+"why": "Length was checked in the stowed pose, not while carrying (R)",
+"do_this": "Measure the outline in every pose, load included",
+"source": "Claude's own work"
+},
+{
+"kind": "Layout",
+"went_wrong": "Six-axis practice arm held only about 18 g",
+"why": "Reach was fixed before the payload was worked out",
+"do_this": "Payload times reach first, then the servo, then the shape",
+"source": "Claude's own work"
+},
+{
+"kind": "Strength",
+"went_wrong": "One-piece bracket broke at its flange",
+"why": "Layers ran across the bend",
+"do_this": "Split it into flat plates bolted together",
+"source": "[ProtoDane Robotics](https://youtu.be/wTKuBBaz3QQ)"
+},
+{
+"kind": "Strength",
+"went_wrong": "Bracket broke when the arm hit itself",
+"why": "It was held at one end only",
+"do_this": "Hold both ends, and add a hard stop",
+"source": "[Kevin Wood](https://youtu.be/JEkqOJ7GwSQ)"
+},
+{
+"kind": "Strength",
+"went_wrong": "Hook broke at its root",
+"why": "The inside corner was sharp",
+"do_this": "Round every inside corner that carries force",
+"source": "[Kody Rogers](https://youtu.be/C5PMA0Irozk)"
+},
+{
+"kind": "Strength",
+"went_wrong": "Printed crank and thin printed pins broke",
+"why": "Too little plastic across the layers (R)",
+"do_this": "Steel rod or pin for cranks, pivots and thin shafts",
+"source": "[carpentopod-v43](https://github.com/abbbe/carpentopod-v43)"
+},
+{
+"kind": "Strength",
+"went_wrong": "Upper link broke twice in the same place",
+"why": "The weak section stayed as it was (R)",
+"do_this": "Change the shape there, then look for the next weakest spot",
+"source": "[Aaed Musa](https://youtu.be/8s9TjRz01fo)"
+},
+{
+"kind": "Strength",
+"went_wrong": "Rails were lightened until they buckled",
+"why": "Material taken from the force path (R)",
+"do_this": "Lighten last, in the middle, never at the edges",
+"source": "[Spectrum3847](https://youtu.be/nsfsSpBtlAg)"
+},
+{
+"kind": "Turning force",
+"went_wrong": "Wheel hub slipped on its tube; wave part slipped after about 600 cycles",
+"why": "Held by friction alone (R)",
+"do_this": "Flat, key or cross pin on everything that turns under load",
+"source": "[Spectrum3847](https://youtu.be/z__6_5ReB0M); [3DprintedLife](https://youtu.be/Emvo3bLT-Z4)"
+},
+{
+"kind": "Turning force",
+"went_wrong": "D-shaped hole gave way before any gear tooth",
+"why": "Small plastic flat carried all the torque (R)",
+"do_this": "Metal hub or horn, or a longer and wider grip",
+"source": "[Maker's Muse](https://youtu.be/ooYEdAX9SnY)"
+},
+{
+"kind": "Turning force",
+"went_wrong": "Cam snapped, and the disc shook",
+"why": "One disc, cam not held at both ends (R)",
+"do_this": "Two discs opposite each other, bearing at both cam ends",
+"source": "[James Bruton](https://youtu.be/tgEOpl880KM)"
+},
+{
+"kind": "Motion",
+"went_wrong": "Shafts melted into their holes, closed gearbox jammed",
+"why": "Rubbing heat could not get out",
+"do_this": "Bearing or bush at every fast shaft, openings in the housing",
+"source": "[Eugene Tkachenko](https://youtu.be/C4GuzKv-25U)"
+},
+{
+"kind": "Motion",
+"went_wrong": "Wide door jammed",
+"why": "Driven at one side only",
+"do_this": "Drive both sides, or guide it over a long length",
+"source": "[Engineezy](https://youtu.be/qcKArylBdE0)"
+},
+{
+"kind": "Motion",
+"went_wrong": "Wheels wobbled after some use",
+"why": "Print-in-place steering wore out",
+"do_this": "Metal pin and a bearing where it turns all the time",
+"source": "[WRO2025_FE_ANTi](https://github.com/atakanersoy/WRO2025_FE_ANTi)"
+},
+{
+"kind": "Motion",
+"went_wrong": "Plate shook into a belt, though CAD showed it clear",
+"why": "A model does not bend or shake",
+"do_this": "Leave extra room beside belts and wheels, brace long plates",
+"source": "[Spectrum3847](https://youtu.be/z__6_5ReB0M)"
+},
+{
+"kind": "Motion",
+"went_wrong": "A gripper jaw needed the servo right to 1 degree",
+"why": "Long lever and hard pads turned a small error into a lost grip",
+"do_this": "Test every pose at 3 degrees of error, use soft pads and a short lever",
+"source": "Claude's own work"
+},
+{
+"kind": "Fits",
+"went_wrong": "Plates shifted until the wheels stood crooked",
+"why": "Screw holes had 0.2 mm of play",
+"do_this": "Locating step or pins, screws only clamp",
+"source": "[Clough42](https://youtu.be/g4hQ4XcZXJU)"
+},
+{
+"kind": "Fits",
+"went_wrong": "Insert pocket failed in the finished part",
+"why": "It was never tested alone",
+"do_this": "Print the pocket alone first",
+"source": "[RockoRobotics](https://youtu.be/7JmhKSYnfbo)"
+},
+{
+"kind": "Fits",
+"went_wrong": "Tyre ring slipped on its rim",
+"why": "Smooth fit without a lock (R)",
+"do_this": "Ribs, a lip or a groove as well as the tight fit",
+"source": "[3D-Files-for-RoboCup-Rescue-Line](https://github.com/giovipeg/3D-Files-for-RoboCup-Rescue-Line)"
+},
+{
+"kind": "Assembly",
+"went_wrong": "Late dovetail could not be slid in",
+"why": "An earlier part was already in the way",
+"do_this": "Walk through the build order again after every change",
+"source": "[Garage Engineering](https://youtu.be/LEkQY2H6_vs)"
+},
+{
+"kind": "Assembly",
+"went_wrong": "Practice arm: servo could not go in, horn screws could not be reached, a yoke cut into the next link",
+"why": "Parts were drawn in place and never put together in order",
+"do_this": "Slide every part in and push a driver to every screw, in the model",
+"source": "Claude's own work"
+},
+{
+"kind": "Checking",
+"went_wrong": "An AI's own check passed 33 parts, and one had a loose piece",
+"why": "It trusted numbers and did not look",
+"do_this": "Test for one connected solid, then look at each part and a cut",
+"source": "[Roborear](https://youtu.be/FhnlcznWAUo)"
+},
+{
+"kind": "Checking",
+"went_wrong": "Trial sketch: an M3 x 12 screw reached only 3 mm into its insert",
+"why": "Bar and gap were left out of the length",
+"do_this": "Write the sum for every screw: all it passes through, plus the grip",
+"source": "Claude's own work"
+},
+{
+"kind": "Checking",
+"went_wrong": "Trial line art held a sensor board by its edges, but only 1.5 mm of edge was free",
+"why": "The layout was drawn before the datasheet was read",
+"do_this": "Put datasheet sizes into the layout before the line art",
+"source": "Claude's own work"
+}
+]

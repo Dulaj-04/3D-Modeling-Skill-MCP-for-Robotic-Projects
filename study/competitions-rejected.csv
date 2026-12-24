@@ -1,0 +1,194 @@
+﻿name,link,why_not_counted
+2020-2021_CAD,https://github.com/62019S/2020-2021_CAD,"A library of bought parts, no robot that could be opened"
+Eurobot-2013,https://github.com/7Robot/Eurobot-2013,"Only electronic parts are readable, no robot"
+rover-ruckus-cad,https://github.com/acmerobotics/rover-ruckus-cad,The readable files are only a bought planetary gearbox; the robot itself is not in them
+AProbotix-Perabots,https://github.com/AdithyaWijewickrama/AProbotix-Perabots,the CAD is made by code and its history names an AI model as co-author
+competition-robots,https://github.com/AgustinPrietoValdez/competition-robots,"1st place stated, but circuit boards and one plastic body"
+NeoSumec-MiniSumo-HW,https://github.com/airsoftak25/NeoSumec-MiniSumo-HW,Circuit board and connectors only
+NeoSumec-MiniSumo-MECH,https://github.com/airsoftak25/NeoSumec-MiniSumo-MECH,Fewer than eight own parts (7)
+SPICE-Y,https://github.com/akoen/SPICE-Y,"Only electronic parts in the files, no robot (2nd place, 2022 course contest)"
+Informatik-Q12---Micromouse,https://github.com/al83012/Informatik-Q12---Micromouse,"Few nameless parts, most files could not be fetched"
+robocon_2027,https://github.com/Alex-cos-ai/robocon_2027,Field model and robots of other makers
+Combat-Robot-,https://github.com/alexraz0/Combat-Robot-,Eight files that are versions of two parts
+cyberhand-emg-prosthetic-hand,https://github.com/AliIbrahim174/cyberhand-emg-prosthetic-hand,"best prototype stated, but the parts are mostly the InMoov hand, not an own design"
+minisumo,https://github.com/Amauryphelps/minisumo,Only wheels and their casting molds
+team_acrv,https://github.com/amazon-picking-challenge/team_acrv,2016 entry with a bought Baxter robot; fewer than 8 own parts (the 2017 winner is not published)
+HyperLine-Robotics-Line-Follower-V3,https://github.com/andreipopescufilimon/HyperLine-Robotics-Line-Follower-V3,only 4 parts published
+softsense,https://github.com/AndreNijman/softsense,its own README shows that the CAD is made with an AI agent
+frc-robot-cad-2025,https://github.com/ankthba/frc-robot-cad-2025,Whole-robot files are Inventor; what opens is the official game field
+lnx-infrabot,https://github.com/anton2026gamca/lnx-infrabot,No result found
+BattleBot,https://github.com/Ardestino/BattleBot,Nothing that could be drawn
+MRLVR17,https://github.com/ArefMq/MRLVR17,Public simulation robots of other makers
+2425_Projet2A_AresCFR,https://github.com/AresEnsea/2425_Projet2A_AresCFR,Only board parts could be opened
+cad-projects,https://github.com/ARIG-Robotique/cad-projects,"2nd in France 2024, SolidWorks files stored where they cannot be fetched"
+VIPER-Combat-Robot,https://github.com/ArnavS-05/VIPER-Combat-Robot,"Seven own parts, several of them versions of one body"
+UCSD-IARC-Quadcopter-CAD,https://github.com/Ayilay/UCSD-IARC-Quadcopter-CAD,Fewer than eight own parts (5)
+Grant-Theft-Autonomous,https://github.com/BaoL067/Grant-Theft-Autonomous,"course champion, only 4 own parts"
+Wro26,https://github.com/Battlepillars/Wro26,"7th in the world 2025 (confirmed), only one own chassis part published"
+Sumec-MiniSumo-HW,https://github.com/bismarx-v1/Sumec-MiniSumo-HW,Circuit boards and connectors only
+FusionZero-Robocup-2026,https://github.com/BlanketOmelette/FusionZero-Robocup-2026,"3rd in the world 2026, no CAD in the project"
+astrohub,https://github.com/bradford415/astrohub,"5th of 44 at IEEE SoutheastCon 2019 by its own words, but only five different parts are published"
+robocup-z3-rescue-robot,https://github.com/bradrushworth/robocup-z3-rescue-robot,the CAD is made by code and its history names an AI model as co-author
+mouse-cad,https://github.com/brilly-mouse/mouse-cad,Six different robot parts (seven tries of one chassis)
+RoboBoat_TU,https://github.com/byrongaspard/RoboBoat_TU,Hull and motor mount only; the rest is bought or example files
+Balancing-Builder-Bot-BB-,https://github.com/Byte-Blender/Balancing-Builder-Bot-BB-,Seven own parts and an incomplete assembly
+mate_rov_2023_cad,https://github.com/CabrilloRoboticsClub/mate_rov_2023_cad,"world champion 2023, the project is empty"
+robotsm19-linefollower,https://github.com/CASE-Association/robotsm19-linefollower,"2nd in Sweden stated, only 2 parts published"
+robotsm20-linefollower,https://github.com/CASE-Association/robotsm20-linefollower,circuit board parts only
+Sumec-MiniSumo-MECH,https://github.com/CatMan167/Sumec-MiniSumo-MECH,Only screws could be opened; the robot is in Inventor files
+beaterbar_battlebot,https://github.com/CBStonesifer/beaterbar_battlebot,Only 3 own parts
+frc2016-tt4467-solidworks,https://github.com/cgosnell/frc2016-tt4467-solidworks,"Almost only official kit parts, nearly no own design"
+Team2083-2014-CAD,https://github.com/chrisdebrunner/Team2083-2014-CAD,Mostly a bought gearbox and small scale sketches of the claw
+SPICE-Y,https://github.com/chrisyoon6/SPICE-Y,"2nd of 16 in 2022, only electronics published"
+2020-Project,https://github.com/CISSROV/2020-Project,Same files as the 2019 project
+SUSTAINA-OP,https://github.com/citbrains/SUSTAINA-OP,"Same robot as SUSTAINA-OP/SUSTAINA-OP, already counted"
+thecombatclovrr,https://github.com/ClovrrLabs/thecombatclovrr,"Six different own parts, the rest are the same parts in a second size"
+Obliterator-Antweight-Battle-bot,https://github.com/CoolMetalClaws/Obliterator-Antweight-Battle-bot,Fewer than eight own parts (7)
+Shoggoth,https://github.com/Crusaders-Official/Shoggoth,Fewer than eight own parts (6)
+wheel-combat-robot,https://github.com/cryphyx/wheel-combat-robot,The maker says it is unfinished and has not run in a match
+UCLRep,https://github.com/CustRep/UCLRep,"The parts are the stock Husky robot, not an own design"
+robotics-igvc,https://github.com/Cypher-Geist/robotics-igvc,Nothing that could be drawn
+micromouse,https://github.com/DalynCoding/micromouse,Fewer than eight own parts (2)
+2020-Team-20-Robotics-CAD,https://github.com/DatastreamV2/2020-Team-20-Robotics-CAD,Robot itself is only in Inventor files that could not be opened; the rest is bought parts
+Battlebot-,https://github.com/diego-jpeg/Battlebot-,246 of the placed parts are missing and the rest lies apart
+miras,https://github.com/Dominik-Workshop/miras,"Shares motor mount and wheel with KamilWuu/EX_ONE_minisumo, too few parts of its own"
+MinisumoEdu,https://github.com/dragonet80/MinisumoEdu,Five different own parts
+MATE-ROV-2016,https://github.com/dspec13/MATE-ROV-2016,"Second place at its regional by its own words, but only small camera mounts of its own are published"
+roboticThingAvoidance,https://github.com/dylanstechmann/roboticThingAvoidance,Contest is in 2027
+rescue_maze_2024,https://github.com/edrobotics/rescue_maze_2024,Fewer than eight own parts (2)
+EDT-Lunabotics-2026,https://github.com/educationmoment/EDT-Lunabotics-2026,"Only body and wheel as simulation shapes, the rest is the arena"
+WRO-FE-XX,https://github.com/ejm22/WRO-FE-XX,No world rank found
+Sisyphus-,https://github.com/EliasP-MT/Sisyphus-,1st place stated; 8 solids of which most are bought parts
+Micromouse,https://github.com/elixir7/Micromouse,Fewer than eight own parts (4)
+THE_SAWMILL,https://github.com/EmilPtr/THE_SAWMILL,Fewer than eight own parts (5)
+neuromouse26,https://github.com/enkhbold470/neuromouse26,"Podium micromouse, but mostly bought electronics; fewer than eight own parts"
+Fairy-Gurren,https://github.com/equipepucpr/Fairy-Gurren,"Only bought parts and a wheel hub are published, no body"
+minisumo-scalak,https://github.com/Eryk-Mozdzen/minisumo-scalak,"The whole robot in the project is another team's design, kept as a reference"
+minisumo-sneak100,https://github.com/Eryk-Mozdzen/minisumo-sneak100,Versions of the same few hull parts
+TAMU_SEDS_Lunabotics,https://github.com/ev-17/TAMU_SEDS_Lunabotics,Only camera models of other makers
+1809-2023,https://github.com/evk25/1809-2023,Nothing that could be drawn
+Robot,https://github.com/faris0326/Robot,the CAD is made by code and its history names an AI model as co-author
+2024CAD,https://github.com/FIRST1939/2024CAD,"Only the drive frame is shared, seven own parts besides bolts and gear"
+XpriT-Robots-OS,https://github.com/FranJx/XpriT-Robots-OS,"3rd national 2023 stated, only 7 parts"
+RescueMaze_FranRobots_WorldWide,https://github.com/franrobots/RescueMaze_FranRobots_WorldWide,"top 10 in the world 2025, but the same robot as the counted 2024 version"
+RBC-soccer-2025,https://github.com/Froggy111/RBC-soccer-2025,circuit boards only
+eurobot-2026-robot,https://github.com/Game-Team-SLSC/eurobot-2026-robot,Circuit board parts only
+RoboCupJunior2026-RobotDatas,https://github.com/Gamu2124/RoboCupJunior2026-RobotDatas,world champion 2026 (confirmed by Ritsumeikan University) but the files are circuit boards; the chassis is not published
+mushak,https://github.com/gautam-dev-maker/mushak,Built on the full KERISE v5 mouse model of another maker
+MINISUMO-TESTE-2026,https://github.com/GEAR-EST/MINISUMO-TESTE-2026,Nothing that could be drawn
+NULunabotics,https://github.com/geisel-m/NULunabotics,No NASA result found
+Robocassano27,https://github.com/Giooooonni93/Robocassano27,newer than any result that could be found; mostly dummy blocks of bought parts
+GrosRobotOfficiel,https://github.com/Gnu-Bricoleur/GrosRobotOfficiel,Only encoder bars and gears are published
+openhand-hardware,https://github.com/GrabLab/openhand-hardware,Research hands with no contest entry
+Line-Follower-3D-CAD-Model,https://github.com/gsgaurav0/Line-Follower-3D-CAD-Model,Fewer than eight own parts (6)
+Hado-Titan,https://github.com/Hado3728/Hado-Titan,Six own parts
+cdfr,https://github.com/Hermine-HRC/cdfr,Four own parts
+krilly,https://github.com/horie-t/krilly,the CAD is made by code and its history names an AI model as co-author
+frc-cad,https://github.com/HuskieRobotics/frc-cad,"regional winner 2013 (confirmed for the team), but the openable files are bought gearboxes and wheels"
+Hacklab-Robotics-Hackathon-2,https://github.com/iambodha/Hacklab-Robotics-Hackathon-2,"1st place 2026 stated, only 4 parts"
+5lbs-Drum-spinner,https://github.com/IshanShrestha77/5lbs-Drum-spinner,"Weapon and most parts are bought models, three own parts"
+X-UniTech,https://github.com/itzcarmennn/X-UniTech,"9th in the world 2026 (confirmed), only 6 parts published"
+Battlebot-Ronin-2,https://github.com/Jaa641/Battlebot-Ronin-2,Fewer than eight own parts (6)
+eurobot_2026_mecanuts_V2,https://github.com/jaafar1712/eurobot_2026_mecanuts_V2,Fewer than eight own parts (1)
+eurobot_2027_mechaknights,https://github.com/jaafar1712/eurobot_2027_mechaknights,Fewer than eight own parts (1)
+MiniSumo-Agility-Hardware,https://github.com/jasiulfarba/MiniSumo-Agility-Hardware,Seven own parts
+Abot-Cruise-Workspace,https://github.com/Javi-vahe/Abot-Cruise-Workspace,"national first prize stated, but only 3 simplified shapes for simulation"
+mini-sumo,https://github.com/jlukas1001/mini-sumo,Seven own parts
+LOREM,https://github.com/kaszmirek/LOREM,"Only a motor holder of its own, the rest are bought boards"
+STM32F4-Microcontroller-Based-Micromouse-Learning-Platform,https://github.com/kavindranugawela/STM32F4-Microcontroller-Based-Micromouse-Learning-Platform,Nothing that could be drawn
+nhk2021_ilias,https://github.com/KeioRoboticsAssociation/nhk2021_ilias,Only game pots and block shapes
+micromouse-kerise-v1,https://github.com/kerikun11/micromouse-kerise-v1,"9th in the freshman class 2016 (confirmed), only a wheel and a motor mount"
+vl53-minisumo,https://github.com/kevinmofso/vl53-minisumo,"Only four own mechanical parts, the rest are bought boards"
+Dexter,https://github.com/kgallspark/Dexter,"Hackaday Prize winner 2018, no openable CAD in this copy"
+Dharma_RoboFest4.0,https://github.com/KIIT-Robotic-Society/Dharma_RoboFest4.0,Nothing that could be drawn
+innex1-rover,https://github.com/KJdotIO/innex1-rover,Outline shapes and rocks only
+IDC_2021_G3,https://github.com/kornvik/IDC_2021_G3,"winner IDC 2021, only 3 boxes published"
+K.A.D-Ballers-RoboCup,https://github.com/Kushal-Sachdeva78/K.A.D-Ballers-RoboCup,Most files are only pointers; the rest are versions of one base and cover
+FRC2015CAD,https://github.com/LakerRobotics/FRC2015CAD,68th in Michigan 2015; mostly bought parts and the official field
+lar-msl,https://github.com/larobotics/lar-msl,only Fusion files (cannot be opened here); 2 simplified shapes
+Toshiba_Micromouse_TXZp,https://github.com/lekevin01/Toshiba_Micromouse_TXZp,Only a chassis and a circuit board are own parts
+Karibous-2017,https://github.com/LesKaribous/Karibous-2017,"Only about five own parts are readable, the rest are bearings and suction cups"
+Karibous-2024-PAMI,https://github.com/LesKaribous/Karibous-2024-PAMI,Mostly circuit board parts; few own parts could be opened
+RoboCupRescueMaze-Lions,https://github.com/LionsRoboticsClub/RoboCupRescueMaze-Lions,Fewer than eight own parts (6)
+robocup-2025-transport-car,https://github.com/LOFENBVB/robocup-2025-transport-car,"666 of the placed parts are missing from the project, the car cannot be put together"
+fish-mouse,https://github.com/lowj/fish-mouse,Only sliding feet in several heights
+BattleBots-CAD-models,https://github.com/LuckyLuciano1/BattleBots-CAD-models,"Unfinished, bought parts laid out without a body"
+IEEE-S101ARM-Competition-Malta-2026-WinningTeam,https://github.com/LukeGrif/IEEE-S101ARM-Competition-Malta-2026-WinningTeam,"winner 2026 stated, but the arm is a standard design; own parts are only props"
+polyu-mate-rov-mechanical,https://github.com/MagosAlcheDigitali/polyu-mate-rov-mechanical,"A gripper study still under way, by its own words not a finished robot"
+The-Force-Robotics---Robot-RoboCup-Junior-Soccer-LW-Secondary-,https://github.com/marcelocga/The-Force-Robotics---Robot-RoboCup-Junior-Soccer-LW-Secondary-,"wheel parts only, result not found"
+NanoBot,https://github.com/marvinramm/NanoBot,Fewer than eight own parts (7)
+MiAM_robotics,https://github.com/matthieuvigne/MiAM_robotics,Nothing that could be drawn
+AUV-2025,https://github.com/mcgill-robotics/AUV-2025,Only four sensor shapes are readable; the vehicle itself is not shared
+LituanicaX_AutonomousCarPlatform,https://github.com/MCiuzelis/LituanicaX_AutonomousCarPlatform,"Mostly boards, only a case and a camera holder of its own"
+CYPHER_2-RoboCup_RescueMaze_2021,https://github.com/MekhyW/CYPHER_2-RoboCup_RescueMaze_2021,"Only one own part is readable, the rest is electronics"
+GAIROS-LineFollower_2018,https://github.com/MekhyW/GAIROS-LineFollower_2018,"2 own chassis parts, the rest bought parts; no result found"
+FRC-2024-CAD-no-LFS,https://github.com/MetroHomeschoolRobotics/FRC-2024-CAD-no-LFS,Only bought parts could be opened
+minimus2,https://github.com/micromouseonline/minimus2,Nothing that could be drawn
+micromouse-kit,https://github.com/micromouseuci/micromouse-kit,Fewer than eight own parts (4)
+WRO2026-FE-StormsNGR,https://github.com/MoCsabi/WRO2026-FE-StormsNGR,"7th in the world 2026 (confirmed), but most parts are the same as the 2025 robot, counted once"
+robogoats-ftc,https://github.com/Na-Li-CDS/robogoats-ftc,Robot made of plain stand-in blocks for a simulator
+ARGUS-ROV,https://github.com/neal4146/ARGUS-ROV,"Course design that is still being revised, no contest named"
+Body-Powered-Exoskeleton-Glove,https://github.com/newdexterity/Body-Powered-Exoskeleton-Glove,Same glove as OpenBionics/Body-Powered-Exoskeleton-Glove in github.csv
+FBG,https://github.com/NJurquet/FBG,Nothing that could be drawn
+solidworksPowerUp,https://github.com/NMHSrobotics/solidworksPowerUp,"Almost all files are the official field, a bought chassis kit and bolts; the team's own robot is only a few parts"
+MicroMouse2017,https://github.com/Northeastern-Micromouse/MicroMouse2017,Six different own parts
+IROS-Minesweeper-Robot,https://github.com/NotCodingRN/IROS-Minesweeper-Robot,"best mechanical design 2019 stated, only 5 own parts"
+Micromouse-UofT,https://github.com/olivercai813/Micromouse-UofT,Fewer than eight own parts (1)
+micromouse,https://github.com/opatiny/micromouse,"Mostly maze pieces, too few robot parts"
+Overengineering-squared-RoboCup,https://github.com/Overengineering-squared/Overengineering-squared-RoboCup,"world champion 2024, the team states it will not share its CAD"
+UsainBot,https://github.com/pacabot/UsainBot,Seven own parts
+GNCea,https://github.com/PalouseRobosub/GNCea,Fewer than eight own parts (2)
+MeKathon,https://github.com/paulmartinezcuenta/MeKathon,Only four or five own parts
+mechanics,https://github.com/Pequi-Mecanico-SSL/mechanics,"Only bought parts of other makers, no own robot parts"
+quadruped-training-Pip,https://github.com/Pip998/quadruped-training-Pip,Fewer than eight own parts (5)
+MicroMouse-LineMaze,https://github.com/prashantbhandary/MicroMouse-LineMaze,"1st place 2025 stated, but circuit boards only"
+MiMiniRobot,https://github.com/ProfCDuqueTec/MiMiniRobot,Seven own parts
+2014RobotCAD-VEX,https://github.com/PYRO-Robotics/2014RobotCAD-VEX,"Only a scissor lift of standard kit bars, no own parts"
+robocon-quadruped-rl,https://github.com/qxsw1234/robocon-quadruped-rl,Public simulation robots of other makers
+EggBot-Sumo-Battlebot-,https://github.com/R2DeezNuts/EggBot-Sumo-Battlebot-,Nothing that could be drawn
+fpv_open_racer,https://github.com/rgbskills/fpv_open_racer,Fewer than eight own parts (4)
+onshape-to-robot-examples,https://github.com/Rhoban/onshape-to-robot-examples,"teaching examples, not a competition robot"
+minesLunabotics2023,https://github.com/rk-hay/minesLunabotics2023,"Four own simulation shapes, the rest are cameras"
+RoboconYamanashiSim,https://github.com/robo2maker2house-pixel/RoboconYamanashiSim,Fewer than eight own parts (5)
+robofest-2025-cad-design,https://github.com/Robofest25-Micromouse-PathFinder/robofest-2025-cad-design,Fewer than eight own parts (6)
+robocup23,https://github.com/saegersven/robocup23,Fewer than eight own parts (7)
+explorer-eod-rescue-robot,https://github.com/SakuraHop/explorer-eod-rescue-robot,provincial first prize 2025 but only 5 own parts published
+robomaster-infantry-mechanical-design,https://github.com/SamWongC/robomaster-infantry-mechanical-design,files stored where they cannot be fetched
+slrc-atmobot,https://github.com/SasaKuruppuarachchi/slrc-atmobot,the CAD is made by code and its history names an AI model as co-author
+IGVC,https://github.com/sdsmt-robotics/IGVC,"Only board parts could be opened, no robot"
+nrc-combat-2020,https://github.com/sdsmt-robotics/nrc-combat-2020,Circuit board only
+LSC-NASA-Lunabotics,https://github.com/SebRincon/LSC-NASA-Lunabotics,Fewer than eight own parts (4)
+MC-Robotics-Battlebot,https://github.com/Sheepy3/MC-Robotics-Battlebot,"No result found, mostly electronics"
+WTR_MechanicalRepository,https://github.com/ShengsiFan/WTR_MechanicalRepository,"Parts library, not one robot"
+2027_ROBOCON_DOG,https://github.com/shirohapantsu/2027_ROBOCON_DOG,Nameless pieces of a robot dog whose maker is not stated
+TuppyMkIV,https://github.com/SketchyBots-of-DFW/TuppyMkIV,Parts of a bought computer board only
+Robowars,https://github.com/soul-rouge/Robowars,Six own parts
+FATEN-RCJ26,https://github.com/Spadeyache/FATEN-RCJ26,"10th in the world 2026, only circuit boards published"
+SARP-Bot,https://github.com/SPARC-Auburn/SARP-Bot,Practice copy of the team's SoutheastCon 2019 robot
+RobocupJunior-Rescue-Material,https://github.com/strassbcarla/RobocupJunior-Rescue-Material,"Field parts, not a robot"
+jijia-2027,https://github.com/sunhailin311756/jijia-2027,Nothing that could be drawn
+SBRT-MATE-ROV_MEC,https://github.com/superarash1/SBRT-MATE-ROV_MEC,"7th of 24 in the world 2025 (confirmed for the team), but own parts are Inventor files that cannot be opened here; only bought parts readable"
+Scratch-Combat-Robot,https://github.com/TCRobotics/Scratch-Combat-Robot,one openable part
+CAD-2015,https://github.com/Team-240/CAD-2015,"Robot is in Inventor files, which cannot be opened here; the readable parts are bought ones only"
+vtitan,https://github.com/teamvoltimor/vtitan,No world rank found
+Microver,https://github.com/Tim4769/Microver,"Swiss Rover Challenge winner 2026, CAD stored where it cannot be fetched"
+EUROBOT_2026_PC,https://github.com/TMANVIT/EUROBOT_2026_PC,Fewer than eight own parts (7)
+Wheeled-Legged-Robot,https://github.com/tszyihuang/Wheeled-Legged-Robot,Seven own parts and no contest named
+athena,https://github.com/tu-darmstadt-ros-pkg/athena,bought parts only
+ukmarsbot-mini,https://github.com/ukmars/ukmarsbot-mini,Six different own parts
+Lunabotics25-26,https://github.com/USF-MARS/Lunabotics25-26,"Only the arena, no robot parts"
+MarsRoverHardware,https://github.com/uwrobotics/MarsRoverHardware,Circuit boards only
+Space-Embodied-Robot-Complete,https://github.com/vehiclewaxberry/Space-Embodied-Robot-Complete,Nothing that could be drawn
+CDFDR-2027,https://github.com/Verboom30/CDFDR-2027,Nothing that could be drawn
+zirconia,https://github.com/viola0222/zirconia,No result found
+FE_WRO_BRAINIACS_2024,https://github.com/Wassim-eng/FE_WRO_BRAINIACS_2024,Only 5 own shapes that could be measured
+robocon-lean,https://github.com/What410802/robocon-lean,Fewer than eight own parts (6)
+Dino_Eurobot_Junior_2022,https://github.com/WissalNaouaii/Dino_Eurobot_Junior_2022,Most files are a 3D printer; only a few robot parts
+micromouse,https://github.com/Wogambula/micromouse,Five own parts
+ZSTU_RoboMaster2022_Sentry_Mechanism,https://github.com/wu-shidong/ZSTU_RoboMaster2022_Sentry_Mechanism,"No result found, 8 shapes"
+RoboPicker,https://github.com/wzzzzq/RoboPicker,"Only six flat own parts, below the minimum of eight"
+Hexa-Bot,https://github.com/XasWorks/Hexa-Bot,Nothing that could be drawn
+iot_micromouse,https://github.com/xuanquanna456/iot_micromouse,Nothing that could be drawn
+yuvaan_mars_rover,https://github.com/yb-robotics/yuvaan_mars_rover,Seven own simulation shapes
+ddonggae,https://github.com/YenCho/ddonggae,"1st of 16 stated, only 6 simplified shapes"
+Ratatouille_3_Micromouse,https://github.com/yousseftamer-eng/Ratatouille_3_Micromouse,Fewer than eight own parts (5)

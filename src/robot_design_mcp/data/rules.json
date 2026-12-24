@@ -1,0 +1,745 @@
+[
+{
+"id": "R01",
+"topic": "Order of work in the CAD program",
+"name": "Fixed things first",
+"rule": "Draw what cannot change as see-through solids: size limit, object to handle, field, maze cell or step.",
+"designs": "ECUST-ROBOCON-2024-mech; magnum-mazebot; me134"
+},
+{
+"id": "R02",
+"topic": "Order of work in the CAD program",
+"name": "Layout before parts",
+"rule": "One sketch or skeleton holds every axis, centre distance, belt length and outer limit. Parts read from it, never from each other. Put each link's axis on its origin.",
+"designs": "Team-4400-FRC-2023-CAD; hexapod-robot",
+"videos": "Creo Parametric"
+},
+{
+"id": "R03",
+"topic": "Order of work in the CAD program",
+"name": "Motion before housings",
+"rule": "Model only the moving bars first, or trace one foot or fingertip through a full cycle, and check the motion.",
+"designs": "3d_printed_arduino_arm",
+"videos": "James Bruton"
+},
+{
+"id": "R04",
+"topic": "Order of work in the CAD program",
+"name": "Bought parts are real models",
+"rule": "Place servos, bearings, boards, plugs, thick wires and every screw with its length. Cut the pockets from them.",
+"designs": "NOVA2; LureBot",
+"videos": "FLA Labs"
+},
+{
+"id": "R05",
+"topic": "Order of work in the CAD program",
+"name": "Load picks the hardware",
+"rule": "Choose bearings, screws and reducer from the load first, then draw the housing round them.",
+"designs": "Industrial-Robot-Design"
+},
+{
+"id": "R06",
+"topic": "Order of work in the CAD program",
+"name": "Print direction before shape",
+"rule": "Name the bed face of each part early. Layer direction decides which snap, hinge, bracket or thread is possible.",
+"videos": "Slant 3D; AlexGyver"
+},
+{
+"id": "R07",
+"topic": "Order of work in the CAD program",
+"name": "Solids, cuts, holes, edges",
+"rule": "Add solids first, then cuts, then holes with the hole tool. Fillets, chamfers and grooves last, each as a separate step. Cut a hollow part's inside again after adding a boss.",
+"designs": "ZJUNlict Mechanics",
+"videos": "Deltahedra"
+},
+{
+"id": "R08",
+"topic": "Order of work in the CAD program",
+"name": "Rough versions side by side",
+"rule": "When it is unclear how to do the job, draw two to four simple ways before detailing one. One team drew an auger, a vacuum, a corer and a sliding plate to collect soil.",
+"designs": "Science-Module"
+},
+{
+"id": "R09",
+"topic": "Order of work in the CAD program",
+"name": "One finished, then repeated",
+"rule": "Complete and check one tooth, slot, leg or joint, then pattern or mirror it. Save a repeated slot or hole group once.",
+"designs": "Hexapod-Parker; Robot-Rescue-2012",
+"videos": "CADelics"
+},
+{
+"id": "R10",
+"topic": "Order of work in the CAD program",
+"name": "Mating shapes from one source",
+"rule": "Cut both halves from one shared sketch, loft or split body at zero gap. Add the clearance as one named last step.",
+"designs": "Speedboat hull in FreeCAD; mobile-robot-gripper",
+"videos": "Maker's Muse"
+},
+{
+"id": "R11",
+"topic": "Order of work in the CAD program",
+"name": "One table of sizes",
+"rule": "Every shared size lives once in a table, with one clearance value per kind of fit. Resize there, never by scaling the shape, because that scales the clearances too. Screws, servo pockets and sensor clips keep their size.",
+"designs": "Karibous-2022-Hardware; hexapod",
+"videos": "Matt Denton"
+},
+{
+"id": "R12",
+"topic": "Order of work in the CAD program",
+"name": "Stable references",
+"rule": "Attach features to named planes and sketches, not to faces made by other features. Centre by symmetry, not by a typed half-width.",
+"videos": "Master FreeCAD; Deltahedra"
+},
+{
+"id": "R13",
+"topic": "Order of work in the CAD program",
+"name": "Counts are risky",
+"rule": "Changing a number of teeth, planets or copies breaks more than changing a length. Rebuild and check after each one.",
+"videos": "Nick Widmann"
+},
+{
+"id": "R14",
+"topic": "Fits and adjustment",
+"name": "Test your own printer",
+"rule": "There is no universal clearance. In a Maker's Muse video the same gauge came free at 0.2 mm on one printer and at 0.4 to 0.5 mm on another. Print one coupon with every critical hole, pocket and screw first.",
+"designs": "stewart-platform-6dof-3d-printed; WapolBot",
+"videos": "Maker's Muse"
+},
+{
+"id": "R15",
+"topic": "Fits and adjustment",
+"name": "Ladder of sizes",
+"rule": "For a critical fit, print steps with the size written on each piece and choose by hand.",
+"designs": "RobotArmEPQ; Osprey Hand",
+"videos": "CNC Kitchen"
+},
+{
+"id": "R16",
+"topic": "Fits and adjustment",
+"name": "Give each hole a job",
+"rule": "Loose, pivot, press once, or grip. One screw line often needs three different holes.",
+"videos": "Slant 3D; Model FACTORY"
+},
+{
+"id": "R17",
+"topic": "Fits and adjustment",
+"name": "Drawn at zero is not advice",
+"rule": "Many files draw shaft and hole at the same size and leave the gap to the drill or printer. Always state the gap you add.",
+"designs": "RC_WheelLeg"
+},
+{
+"id": "R18",
+"topic": "Fits and adjustment",
+"name": "Corners need more room",
+"rule": "Give square fits more clearance than round ones, because printed corners swell.",
+"videos": "Lost In Tech"
+},
+{
+"id": "R19",
+"topic": "Fits and adjustment",
+"name": "Add up the chain",
+"rule": "List the sizes that set a gap. Report the worst case as well as the likely one.",
+"videos": "Engineering Gone Wild"
+},
+{
+"id": "R20",
+"topic": "Fits and adjustment",
+"name": "Let a taper take the error",
+"rule": "A taper or a thin bending feature beats hunting for an exact gap.",
+"videos": "NeedItMakeIt; AlexGyver"
+},
+{
+"id": "R21",
+"topic": "Fits and adjustment",
+"name": "Plan the adjustment",
+"rule": "Use a slot, a split ring with one screw, or a stepped shim wherever a height, belt, chain, battery or gear mesh is set later. Slanted slots in two plates that lie on each other set angle and height with the same screws.",
+"designs": "SCARA; EVA-RT; Inspection arm (Masterarbeit); Adaptive steering wheel and pedal tray"
+},
+{
+"id": "R22",
+"topic": "Fits and adjustment",
+"name": "Small part for the critical size",
+"rule": "Put a critical fit, angle or bearing seat in a small insert or wedge. Another value then needs one small print. For a belt ratio, keep the hub and change only the wheel's outer size.",
+"designs": "ZENITH-Z1; Gearbox (Conical); hRobot arm"
+},
+{
+"id": "R23",
+"topic": "Joining parts",
+"name": "Screws clamp, shapes locate",
+"rule": "Let a step, tab, tongue, pin or key carry the force and set the position. Screws only keep the parts closed.",
+"designs": "Cycloidal-Drive-Design",
+"videos": "Clough42"
+},
+{
+"id": "R24",
+"topic": "Joining parts",
+"name": "Inserts from the far side",
+"rule": "Press heat-set inserts in from the side opposite the screw head, so the screw pulls them deeper. Add walls around them, not infill.",
+"designs": "3d-printed-fpv-drone-frame",
+"videos": "Made with Layers"
+},
+{
+"id": "R25",
+"topic": "Joining parts",
+"name": "Screw straight into plastic",
+"rule": "Fine for a joint opened rarely, with a tested pilot hole and four walls. In one PLA test M3 held 142 kg this way, 157 to 181 kg in good inserts and 39 kg in a cheap one. Use inserts or nuts for joints opened often.",
+"videos": "CNC Kitchen"
+},
+{
+"id": "R26",
+"topic": "Joining parts",
+"name": "Snaps",
+"rule": "The arm bends along the layers. Tune length first, then thickness. Round the root, chamfer the entry, leave room to bend. Use metal if the spring stays loaded, because plastic creeps. When the force is unknown, print a small family: one rover has five clip openings.",
+"designs": "BoboBOT; LibreCube rover wheels assembly",
+"videos": "Amy Makes Stuff"
+},
+{
+"id": "R27",
+"topic": "Joining parts",
+"name": "Dovetails",
+"rule": "Taper them so they tighten at the end, and give the hidden end extra room.",
+"designs": "Robotont 3",
+"videos": "NeedItMakeIt"
+},
+{
+"id": "R28",
+"topic": "Joining parts",
+"name": "Lids",
+"rule": "A step inside the wall closes the seam and centres the lid. Bayonet if opened often, tapered push fit if rarely, corner magnets for very fast access.",
+"designs": "Robossembler vacuum gripper; Really Simple Animatronic Tail",
+"videos": "Slant 3D"
+},
+{
+"id": "R29",
+"topic": "Joining parts",
+"name": "Clamp round motors",
+"rule": "Use a saddle and cap, or a split ring that one screw closes.",
+"designs": "mclaren-6wd-sumobot; Racing line follower; WRO_FE_2026_FoxRobotics"
+},
+{
+"id": "R30",
+"topic": "Joining parts",
+"name": "Same long screws through the stack",
+"rule": "Give slices of a round housing one ear pattern, so the same screws close them all. A gear stage is then added as a slice.",
+"designs": "Dexter arm exoskeleton; Gearbox (Planetary)"
+},
+{
+"id": "R31",
+"topic": "Joining parts",
+"name": "Tapped corner blocks",
+"rule": "Small square metal strips with tapped holes hold plates at a right angle, 8 x 8 mm for M3 and 10 x 10 mm for M4. Name them by hole distance.",
+"designs": "gcs-gold-medal"
+},
+{
+"id": "R32",
+"topic": "Joining parts",
+"name": "Replaceable bush",
+"rule": "Put a printed bush in a wearing pivot, so only the bush is changed.",
+"designs": "rocker-bogie-rover; Lobster Thumb"
+},
+{
+"id": "R33",
+"topic": "Joining parts",
+"name": "Metal for loaded pins",
+"rule": "Printed pins and crank shafts broke. Use steel. For a light printed hinge pin, end it in a cone so it prints without support.",
+"designs": "carpentopod-v43; Parametric printed drive chain and sprockets"
+},
+{
+"id": "R34",
+"topic": "Joining parts",
+"name": "Hinge without hardware",
+"rule": "Make the pin tight in one part and free in the other. A square head in a square seat stops it turning.",
+"designs": "aero-hand-open; Phoenix Hand v3"
+},
+{
+"id": "R35",
+"topic": "Joining parts",
+"name": "Seal one small box",
+"rule": "For wet robots put the electronics in one round sealed tube or pod with an O-ring lid, and let the outer hull flood. Test the seal on a short piece first.",
+"designs": "RC submarine (trevor-longs-code); simple-rov; eel_Robot_underwater"
+},
+{
+"id": "R36",
+"topic": "Joints and shafts",
+"name": "Hold both ends",
+"rule": "Horn on one side, bearing or pin on the other, so the motor only turns the joint and carries no load. A C-shaped bracket does it with one part; a servo without a rear shaft gets a clip-on cap with a pivot. Never hang a wheel or arm on a bare motor shaft.",
+"designs": "SO-ARM100; hexapod-robot; LEAP Hand; me134",
+"videos": "James Bruton"
+},
+{
+"id": "R37",
+"topic": "Joints and shafts",
+"name": "Sink the horn",
+"rule": "Cut the servo horn's shape into the link. The shape carries the torque and the screws only hold it.",
+"designs": "citro; Bras robotique"
+},
+{
+"id": "R38",
+"topic": "Joints and shafts",
+"name": "Dead axle",
+"rule": "A wheel, blade or roller can turn on a fixed bolt that also ties two walls together.",
+"designs": "ONYX; PaltuBot"
+},
+{
+"id": "R39",
+"topic": "Joints and shafts",
+"name": "Wide bearing under a turning base",
+"rule": "Use a ring bearing, loose balls or two bearings far apart, with the centre free for cables.",
+"designs": "3D-printed-Robotic-Arm; BetaBots robot arm V4",
+"videos": "WhippetInTech"
+},
+{
+"id": "R40",
+"topic": "Joints and shafts",
+"name": "One bearing size",
+"rule": "Use one bearing and one shaft size through the whole robot where possible.",
+"designs": "wheelbot-bp; 2025-Ri3D"
+},
+{
+"id": "R41",
+"topic": "Joints and shafts",
+"name": "Housing as the bearing seat",
+"rule": "A large motor or bearing can carry the joint itself: a 98.0 mm motor sits in a 98.1 mm hole in the hip plate, with no extra block. Check first that its maker allows side load.",
+"designs": "rm-27wheel-leg; FRC-2015-RobotCAD"
+},
+{
+"id": "R42",
+"topic": "Joints and shafts",
+"name": "Hard stops",
+"rule": "Separate, replaceable and far from the axis. A tab on a turning disc can be both stop and home position.",
+"designs": "Six-Axis-Robot-Arm; PAROL6-Desktop-robot-arm; Two-axis camera gimbal"
+},
+{
+"id": "R43",
+"topic": "Joints and shafts",
+"name": "Tight holes in torque joints",
+"rule": "Loose bolt holes can cause more play than the belts.",
+"videos": "How To Mechatronics"
+},
+{
+"id": "R44",
+"topic": "Joints and shafts",
+"name": "Cables through the axis",
+"rule": "Plan the cable path and the bend room with the joint, not after it.",
+"designs": "BetaBots robot arm V4; Pitch Gearbox; PAROL6-Desktop-robot-arm",
+"videos": "Munro Live"
+},
+{
+"id": "R45",
+"topic": "Arms and links",
+"name": "Motors low",
+"rule": "Keep motors near the base or body and send motion out by bars, belts, cables or shafts. A motor further out gets smaller towards the wrist.",
+"designs": "EEZYbotARM; mini-quadruped-design"
+},
+{
+"id": "R46",
+"topic": "Arms and links",
+"name": "Balance the resting weight",
+"rule": "Let a spring, gas spring or counterweight hold the arm or leg, so the motor only moves it.",
+"designs": "wheel_leg_robot; YASKAWA Robot No. MC2000II; Lunabotics-2022-2023-Team-CAD"
+},
+{
+"id": "R47",
+"topic": "Arms and links",
+"name": "Parallel bars",
+"rule": "They keep a tool, foot or claw level with one motor less.",
+"designs": "chess_robot; YASKAWA Robot No. MPL160-100II"
+},
+{
+"id": "R48",
+"topic": "Arms and links",
+"name": "Size at the worst pose",
+"rule": "Calculate each joint at its own worst pose, and lighten the forearm before buying a bigger servo. In one arm 16.1 of 23.6 kg cm at the shoulder was the arm itself.",
+"videos": "OmArTronics"
+},
+{
+"id": "R49",
+"topic": "Arms and links",
+"name": "Line up the axes",
+"rule": "Offset axes only for a reason, such as folding the arm back beside its base. Any other offset makes the maths harder.",
+"designs": "rover-arm",
+"videos": "Skyentific"
+},
+{
+"id": "R50",
+"topic": "Arms and links",
+"name": "Choose the link type",
+"rule": "Two plates with spacers are simplest. A closed box resists twist. A tub with a lid, or a link split along its middle, lets servo and cable drop in.",
+"designs": "SmallRobotArm; SirGrab; Seeed reBot DevArm"
+},
+{
+"id": "R51",
+"topic": "Arms and links",
+"name": "Tube and knots",
+"rule": "For length use metal or carbon tube and print the joints. A new reach is a new tube.",
+"designs": "Delta-Robot; OmniRotor; Agility Cassie"
+},
+{
+"id": "R52",
+"topic": "Arms and links",
+"name": "Strong ends, light middle",
+"rule": "Keep the material at bearings, holes and outer edges. Open the middle with windows, ribs or truss, outer links first.",
+"designs": "I2RT YAM; Berkeley Humanoid; Delta_Robot_CAD_Design"
+},
+{
+"id": "R53",
+"topic": "Arms and links",
+"name": "Same housing at both ends",
+"rule": "Put a plain piece between. A new length then changes one part.",
+"designs": "ARX L5 arm; Retailor mobile robot with arm"
+},
+{
+"id": "R54",
+"topic": "Shaping a printed part",
+"name": "Solid block first",
+"rule": "Start a bracket from a block and cut the clearances. Thin ribs copied from moulded parts are weaker and slower to print. Ribs belong in large thin shells and round joints.",
+"designs": "humanoid_op_ros",
+"videos": "Slant 3D; Alexandre Chappel"
+},
+{
+"id": "R55",
+"topic": "Shaping a printed part",
+"name": "Every downward face",
+"rule": "List them and give each a slope, a bridge or a split. A roof over a moving part gets a peak. Draw a needed support as its own body.",
+"videos": "Maker's Muse; Slant 3D"
+},
+{
+"id": "R56",
+"topic": "Shaping a printed part",
+"name": "Split by layer direction",
+"rule": "Split a tall body into rings, and an L or U bracket loaded across its layers into flat plates.",
+"designs": "LearnBot educational robot",
+"videos": "ProtoDane"
+},
+{
+"id": "R57",
+"topic": "Shaping a printed part",
+"name": "Split for the bed",
+"rule": "Cut at a joint or an existing wall, with keyed or dovetail edges, and tie the pieces with rods or profiles.",
+"designs": "RomniBot; BABOT ball balancer; agriwing-100"
+},
+{
+"id": "R58",
+"topic": "Shaping a printed part",
+"name": "Split by material",
+"rule": "Stiff plastic where load enters, light plastic for skin, soft plastic for bumpers and grip.",
+"designs": "Havoc-F-v5; Shadow DEX-EE; SUSTAINA-OP"
+},
+{
+"id": "R59",
+"topic": "Shaping a printed part",
+"name": "Bone and skin",
+"rule": "An inner frame carries the load and a light shell gives the look. If the look is given, model the shell first. Hide clips and screws inside the seams. If weight or part count matters most, let one shell do both, with posts and motor seats inside.",
+"designs": "Anthropomorphic Robot Hand and Arm (DeepMind); OpenPerseverance; HR-OS1 Humanoid Robot Kit; warehouse-amr-ros2"
+},
+{
+"id": "R60",
+"topic": "Shaping a printed part",
+"name": "Line width sets the wall",
+"rule": "Make walls and bending strips a multiple of the line width.",
+"videos": "Contrive Design; Stephen Duke"
+},
+{
+"id": "R61",
+"topic": "Shaping a printed part",
+"name": "Flat plates into a frame",
+"rule": "Join flat plates with tabs, stand one plate on edge under another, or slide two plates into each other through half-depth notches. Fold or lift a thin edge to stiffen it. Draw laser-cut parts as sheets from the start, with the cutting outline ready.",
+"designs": "3H-Robot; Octapod robot; V1 research ROV; ROBOTIS OP3"
+},
+{
+"id": "R62",
+"topic": "Shaping a printed part",
+"name": "Printed springs",
+"rule": "Print a zigzag or leaf on its side, so the layers run along the bend. Thin strips can replace pins for small turns.",
+"designs": "spiky-lizard-robot; WapolBot"
+},
+{
+"id": "R63",
+"topic": "Shaping a printed part",
+"name": "Worn on the body",
+"rule": "Put a scan or simple limb model in the file first and build round it with a gap. Make the user's sizes the first parameters. Scale fingers only in length.",
+"designs": "G-Exo; Zero Arm V2.0; ProstheticHand"
+},
+{
+"id": "R64",
+"topic": "Shaping a printed part",
+"name": "Soft parts",
+"rule": "Draw the mould from the finished part, with the inside of an air chamber as a separate core. For a simple finger print one TPU piece with V notches and about 2 mm left as hinge.",
+"designs": "wall-climbing-cad; Grasp_Bionic_Hand; karibous-2024-hardware"
+},
+{
+"id": "R65",
+"topic": "Gears and drives",
+"name": "Centre distance removes play",
+"rule": "Calculate it from the pitch diameters and hold it with one part. Teeth never locate the gear. Herringbone teeth keep gears centred but do not remove play.",
+"designs": "LazyGo_WRO2025; nimbro-op2",
+"videos": "Let's Print"
+},
+{
+"id": "R66",
+"topic": "Gears and drives",
+"name": "Motor seat and bearing together",
+"rule": "Keep the motor seat and the shaft bearing in one part. Split bearing seats at the axle line for easy assembly.",
+"designs": "LazyGo_WRO2025; greenbotics-2026"
+},
+{
+"id": "R67",
+"topic": "Gears and drives",
+"name": "Remaining play",
+"rule": "Use a gear in two halves turned against each other, a spring that presses gears together, or a rope drive.",
+"designs": "Anti-Backlash-Cycloidal-Actuator; CapLeg; Trillium II fibre robot"
+},
+{
+"id": "R68",
+"topic": "Gears and drives",
+"name": "Start size",
+"rule": "Module 0.8 or more with a 0.4 mm nozzle. Check in code that the tooth counts can be assembled.",
+"videos": "Tube Underdeveloped; Christopher's Factory"
+},
+{
+"id": "R69",
+"topic": "Gears and drives",
+"name": "Choose the fixed member first",
+"rule": "Which gear stands still sets ratio and direction. Decide it before drawing the housing.",
+"videos": "3D Printer Academy"
+},
+{
+"id": "R70",
+"topic": "Gears and drives",
+"name": "Cycloidal",
+"rule": "Draw the curve by script and check it in 2D. Set two discs opposite each other and put bearings on the output pins.",
+"designs": "cycloidal_gearbox",
+"videos": "RoTechnic"
+},
+{
+"id": "R71",
+"topic": "Gears and drives",
+"name": "Fewer drive parts",
+"rule": "Cut the ring gear into the housing, or merge output gear and bracket. Keep the ring separate if it will wear.",
+"designs": "OpenTorque-Actuator; ToddlerBot"
+},
+{
+"id": "R72",
+"topic": "Gears and drives",
+"name": "Check the hub first",
+"rule": "Printed D-shaped bores fail before the teeth. A square axle end or a sunk metal horn carries torque better.",
+"designs": "Functional differential gear system",
+"videos": "Maker's Muse"
+},
+{
+"id": "R73",
+"topic": "Gears and drives",
+"name": "Print a slice first",
+"rule": "Test a seal, a pin seat or gear teeth as a ring, half or lid before the full housing.",
+"designs": "wall-climbing-cad; Integrated-Cycloidal-Robotic-Actuator; Robotic-Arm"
+},
+{
+"id": "R74",
+"topic": "Gears and drives",
+"name": "Test in the real housing",
+"rule": "A gear test outside the housing hides binding. Turn it by hand through a full cycle before the motor goes in.",
+"videos": "3D all"
+},
+{
+"id": "R75",
+"topic": "Gears and drives",
+"name": "Reducer choice",
+"rule": "Two-stage belt for a small joint, cycloidal for printed strength. Makers disagree on planetary or cycloidal, and build quality decides.",
+"videos": "How To Mechatronics; Naz Louis"
+},
+{
+"id": "R76",
+"topic": "Chassis, wheels and legs",
+"name": "Heavy things first",
+"rule": "Place battery and motors first, low and near the centre. In a walking robot the battery decides the balance. Draw ballast as a part.",
+"designs": "Micro sumo paladin; UltiBot; mk6-robot-arm"
+},
+{
+"id": "R77",
+"topic": "Chassis, wheels and legs",
+"name": "One hole grid",
+"rule": "Give the deck one hole pattern, matched to any bought frame system, and fit every bracket to it.",
+"designs": "frindo; ROS-Robot; Robot VEX V2"
+},
+{
+"id": "R78",
+"topic": "Chassis, wheels and legs",
+"name": "Board carriers",
+"rule": "Give each circuit board its own small carrier or frame that comes out in one piece.",
+"designs": "Autonomous-10th-Scale-RC-Car"
+},
+{
+"id": "R79",
+"topic": "Chassis, wheels and legs",
+"name": "Invisible volumes",
+"rule": "Model sensor cones, hands, tools and the space swept by everything that steers. Look for overlap.",
+"designs": "phoebot-cad; Carltron-FE-2026",
+"videos": "snarkyboojum"
+},
+{
+"id": "R80",
+"topic": "Chassis, wheels and legs",
+"name": "Rocker rover",
+"rule": "Join left and right rocker with a bar across the body, so the body stays at the middle angle.",
+"designs": "EQM_MARSROVER; Rover YADRO for 3D printing; kalman_robot"
+},
+{
+"id": "R81",
+"topic": "Chassis, wheels and legs",
+"name": "Tension and guidance",
+"rule": "Tracks, belts and cords need a tension slot or idler. Drive a wide slider at both ends, or it jams.",
+"designs": "Universal Servo Driven Tank Tracks",
+"videos": "Engineezy"
+},
+{
+"id": "R82",
+"topic": "Chassis, wheels and legs",
+"name": "Feet that settle",
+"rule": "Hang a foot on a ball joint, so it lies flat on uneven ground or a wall.",
+"designs": "Gecko-inspired climbing robots"
+},
+{
+"id": "R83",
+"topic": "Chassis, wheels and legs",
+"name": "Wheels",
+"rule": "Rigid rim, separate tyre, one shared hub. Cast rubber needs T-shaped keys on the rim or a star key in the hub face. Printed wheels may not run true: Greenbotics went back to bought ones.",
+"designs": "Combat_Robot_3lb; greenbotics-2026; Line follower with truss body; Racing line follower"
+},
+{
+"id": "R84",
+"topic": "Chassis, wheels and legs",
+"name": "One module, repeated",
+"rule": "Prove one leg, wheel or steering unit before copying it.",
+"designs": "Akrobat - Six-legged robot; NighthawkCAD",
+"videos": "James Bruton"
+},
+{
+"id": "R85",
+"topic": "Chassis, wheels and legs",
+"name": "Breaks first, swaps fast",
+"rule": "Make the part that takes the hit small, separate and equal on all sides.",
+"designs": "ArlosQuad; Typhon",
+"videos": "curv lab"
+},
+{
+"id": "R86",
+"topic": "Grippers and hands",
+"name": "Support the jaws",
+"rule": "Hold jaw pivots between two plates and model the end stop. A bought linear rail can take the side load. Without one, give a sliding jaw a long guide leg, or it tilts.",
+"designs": "ST3215-Servo-Gripper; WiLi wireless linear gripper",
+"videos": "Macshay Creations"
+},
+{
+"id": "R87",
+"topic": "Grippers and hands",
+"name": "Cords",
+"rule": "Give every cord a tensioner, lead it close to the joint axis, and hang it on a floating pulley so each finger stops when it touches. Small bearings at the bends cut the rubbing, and an hourglass groove centres a cord on its spool.",
+"designs": "Forces-for-free hand (F3); Wall plotter; UnderActuated_prosthetic_hand; Cyborg Beast; ProstheticHand"
+},
+{
+"id": "R88",
+"topic": "Grippers and hands",
+"name": "Fragile objects",
+"rule": "Put a known spring between servo and finger.",
+"videos": "James Bruton"
+},
+{
+"id": "R89",
+"topic": "Grippers and hands",
+"name": "One plug, many jaws",
+"rule": "Give all jaws, tools and links one shared flange, plug or geared base, and redraw only the end that does the work. Put the object size in the file name.",
+"designs": "gcs-gold-medal; NEXUS-TN; mobile-robot-gripper; Sugru Fixbot; OBR-2017"
+},
+{
+"id": "R90",
+"topic": "Checks before printing",
+"name": "Resize on purpose",
+"rule": "Change each main size by about 20% both ways and each count by one. See what breaks, then change it back.",
+"videos": "Engineering Gone Wild; Nick Widmann"
+},
+{
+"id": "R91",
+"topic": "Checks before printing",
+"name": "One solid per part",
+"rule": "Count the bodies in each part and look at it. An AI check passed 33 parts while one had a loose section.",
+"videos": "Roborear"
+},
+{
+"id": "R92",
+"topic": "Checks before printing",
+"name": "Walk through the assembly",
+"rule": "Slide each part in, in build order, and reach each screw with a driver. Repeat after every late change.",
+"videos": "Garage Engineering; Jeremy Fielding"
+},
+{
+"id": "R93",
+"topic": "Checks before printing",
+"name": "Weigh the model and the print",
+"rule": "Set the material on every part, keep a weight budget, and compare with the scale. One walking robot came out at 1.5 kg, too heavy for its servos, and the new aim was 1.2 kg.",
+"designs": "Robotic_Studio_Bipedal_Robot; naminukas",
+"videos": "OmArTronics"
+},
+{
+"id": "R94",
+"topic": "Checks before printing",
+"name": "Test repeated use",
+"rule": "One wave gearbox slipped after about 600 cycles. A single load test would have missed it.",
+"videos": "3DprintedLife"
+},
+{
+"id": "R95",
+"topic": "Files and reuse",
+"name": "Few kinds of parts",
+"rule": "Use one servo, one screw size and one bracket as often as possible. Make left and right the same or mirrored. Ask whether two parts could become one.",
+"designs": "Hephaestus; nimbro-op2"
+},
+{
+"id": "R96",
+"topic": "Files and reuse",
+"name": "One motor-specific part",
+"rule": "Keep the motor's shape in one small bracket, so a new motor changes one part.",
+"designs": "MSG-compliant-AI-stepper-gripper; Botmobile Dune Buggy; stack-chan"
+},
+{
+"id": "R97",
+"topic": "Files and reuse",
+"name": "Names",
+"rule": "Joint, side, count, material and version. Cut length for tubes and spacers, so the file list is the cut list; module, teeth and bore for gears. Number in build order. Mark made or bought.",
+"designs": "QBi_cad; NighthawkCAD; Robot-1; LazyGo_WRO2025"
+},
+{
+"id": "R98",
+"topic": "Files and reuse",
+"name": "Rename inside the CAD program",
+"rule": "Files renamed outside it broke 33 links in one robot.",
+"designs": "shawtyBot"
+},
+{
+"id": "R99",
+"topic": "Files and reuse",
+"name": "Keep old versions",
+"rule": "One line on why each changed and what it weighed. Freeze a full copy at each milestone.",
+"designs": "Integrated-Joint-Actuator; TIGERs-Mannheim mechanics"
+},
+{
+"id": "R100",
+"topic": "Files and reuse",
+"name": "Jigs belong to the design",
+"rule": "Draw drill guides, alignment jigs and a stand that holds joints at zero together with the parts.",
+"designs": "wolf-actuator; Mechanical; TerraForces WRO2026-Future-Engineers"
+},
+{
+"id": "R101",
+"topic": "Files and reuse",
+"name": "Share so others can use it",
+"rule": "Give STEP or the source, a STEP of the whole assembly, and a licence. Test the download.",
+"designs": "SigGear-product-docs"
+},
+{
+"id": "R102",
+"topic": "Files and reuse",
+"name": "Three pictures",
+"rule": "Show an assembly closed, pulled apart and cut through the joint. Keep a plain block twin of each moving link for fast collision checks.",
+"designs": "Integrated-Cycloidal-Robotic-Actuator; SUSTAINA-OP"
+}
+]
