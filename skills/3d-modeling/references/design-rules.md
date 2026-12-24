@@ -1,6 +1,6 @@
 # Rules from real designs
 
-**Designs:** 1,431 robotics designs, 666 from GitHub, 518 from model sites and open collections (Sketchfab, GitLab, Thingiverse, MuJoCo Menagerie, Zenodo, NIH 3D) and 247 from robot competitions. They include drones, RC vehicles, prosthetics, exoskeletons and gearboxes. Files were opened and measured by script, and pictures of the parts were looked at. **Makers:** 200 YouTube videos from 123 channels, 191 studied through the full transcript (53 of them also through 20 still frames each) and 9 silent ones through still frames.
+**Designs:** 1,431 robotics designs, 666 from GitHub, 518 from model sites and open collections (Sketchfab, GitLab, Thingiverse, MuJoCo Menagerie, Zenodo, NIH 3D) and 247 from robot competitions. They include drones, RC vehicles, prosthetics, exoskeletons and gearboxes. Files were opened and measured by script, and pictures of the parts were looked at. **Makers:** 200 YouTube videos from 123 channels, 191 studied through the full transcript (70 of them also through 20 still frames each) and 9 silent ones through still frames.
 
 These are the details behind "Think like an experienced robot designer". The name in brackets is one example: a design, or a channel marked "video". The rules are Claude's reading of the shapes and of what makers say. Video numbers are the maker's own claims. Claude printed and tested nothing, so treat this as common practice, not proof. Check the licence before copying any shape.
 

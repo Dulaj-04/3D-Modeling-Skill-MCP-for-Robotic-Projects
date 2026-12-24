@@ -71,7 +71,7 @@
 },
 {
 "feature": "Weight-saving window",
-"put_it": "In the middle, between the force paths. Keep a ring round each hole and both outer edges",
+"put_it": "In the middle, between the force paths. Mark every part's holes first, then cut only between them. Keep a ring round each hole, both outer edges and diagonal strips",
 "because": "The middle of a bent part carries little",
 "otherwise": "The part folds at the window",
 "source": "[Ozone Robotics](https://youtu.be/0RI9MWFob0A); edges: reading"
@@ -85,14 +85,14 @@
 },
 {
 "feature": "Snap",
-"put_it": "Nub in the middle of a long wall, about half the wall long. Spring part behind a slot, with empty room to bend",
+"put_it": "Nub in the middle of a long wall, about half the wall long. Spring part behind a slot, with empty room to bend. In a thin wall, thicken it there before cutting the slot",
 "because": "A wall bends most there",
 "otherwise": "Near a corner the nub shears, without room the spring breaks",
 "source": "[Adafruit](https://youtu.be/VVmOtM60VWw) (size), [Maker's Muse](https://youtu.be/FzCm1iTf8PA) (room); place: reading"
 },
 {
 "feature": "Cable",
-"put_it": "Through the joint axis or close beside it, with a clamp before the plug. On a motor, out on the side away from the output",
+"put_it": "Through the joint axis, or as a small spare loop close beside it, with a clamp before the plug. Plugs at the foot of an arm, so it comes off in one go. On a motor, out on the side away from the output",
 "because": "Near the axis its length hardly changes",
 "otherwise": "It is pulled, pinched or worn at every turn",
 "source": "[Munro Live](https://youtu.be/CSJydnLzBAo); clamp: reading"
@@ -257,5 +257,103 @@
 "because": "It wraps only if it can bend",
 "otherwise": "It acts like a stiff bar",
 "source": "reading"
+},
+{
+"feature": "Bearing seat in a hollow arm or base",
+"put_it": "Joined to the outer wall by thin ribs all round, lid screw posts in the rim",
+"because": "A seat standing alone on a thin floor tilts under load",
+"otherwise": "The joint leans although the bearing is good",
+"source": "[How To Mechatronics](https://youtu.be/1QHJksTrk8s) (the flex); ribs: reading"
+},
+{
+"feature": "Printed shaft",
+"put_it": "Printed lying flat, so the layers run along its length",
+"because": "The side force then crosses the lines instead of pulling layers apart",
+"otherwise": "It snaps between two layers",
+"source": "[Model FACTORY Builds](https://youtu.be/gocSfy8zPko)"
+},
+{
+"feature": "Servo joint",
+"put_it": "A fork: servo fixed in one cheek, bearing in the other, far side free to slide a little. Metal horn at the shoulder",
+"because": "The servo only turns, the fork carries the weight",
+"otherwise": "The gears carry the arm, and a plastic horn loses its teeth",
+"source": "[OmArTronics](https://youtu.be/kEEwkNeE9UQ)"
+},
+{
+"feature": "Motor inside an arm",
+"put_it": "Back toward the previous joint, with a belt to the axis and vent holes round it",
+"because": "Weight is easier to lift there, and an enclosed motor needs air",
+"otherwise": "The arm lifts its own motors, and they get hot",
+"source": "[Skyentific](https://youtu.be/oFCUw1pXlnA) (air); place: reading"
+},
+{
+"feature": "Shell of an arm link",
+"put_it": "One stiff half carries motor, reducer and bearings, the other is only a cover with small screws along the edge",
+"because": "All axes sit in one part and stay in line when it is opened",
+"otherwise": "Every opening moves the axes",
+"source": "[Mishin Machine](https://youtu.be/qJvvW9VOMgw) (two halves); alignment: reading"
+},
+{
+"feature": "Base motor, drivers and power supply of an arm",
+"put_it": "Beside the arm on the ground plate, in a vented box",
+"because": "Nothing that can stand still has to be lifted or turned",
+"otherwise": "The arm is heavier and the cables twist",
+"source": "reading"
+},
+{
+"feature": "Large output bearing of a joint",
+"put_it": "Between two screw circles: closing screws outside it, output screws inside it",
+"because": "The next link hangs on the wide bearing, not on the motor shaft",
+"otherwise": "The shaft bends, or the bearing blocks the screws",
+"source": "reading"
+},
+{
+"feature": "Pins and output bolts of a reducer",
+"put_it": "Held at both ends, between two plates",
+"because": "The gear pushes sideways on each pin",
+"otherwise": "Pins lean, and a few carry all the load",
+"source": "[James Bruton](https://youtu.be/tgEOpl880KM) (cam); pins: reading"
+},
+{
+"feature": "Two plates of an open gearbox",
+"put_it": "Spacers at the corners, at least 2.5 mm outside the big gear. Output bearing in both plates",
+"because": "Wide spacers hold the shafts parallel",
+"otherwise": "The plates lean, or a spacer touches the gear",
+"source": "[The Skyline Spartabots](https://youtu.be/t3fg5e-PKNc) (gap); wide spacers: reading"
+},
+{
+"feature": "Seam between box and lid",
+"put_it": "Near an edge, or slanting down a side wall. Not across the middle of the visible face",
+"because": "The eye follows the edge",
+"otherwise": "A step or colour line stands out on the front",
+"source": "[Slant 3D](https://youtu.be/W5WdUF4Y_FI)"
+},
+{
+"feature": "Tie beam on a flat chassis",
+"put_it": "On top, from the front housing to the rear housing",
+"because": "Plate and beam form a frame, which bends far less",
+"otherwise": "The plate bends and the shaft comes out of its seat",
+"source": "[curv lab](https://youtu.be/SWU7tfwpoAk)"
+},
+{
+"feature": "Motor and steering servo of a small car",
+"put_it": "On a narrow spine along the middle, between the axles",
+"because": "Left and right weigh the same, and the wheels have room to turn",
+"otherwise": "It pulls to one side, or a wheel hits a part",
+"source": "reading"
+},
+{
+"feature": "Wheels of a round robot",
+"put_it": "On the middle line of the plate and inside its edge, electronics between them",
+"because": "It turns on the spot and nothing sticks out",
+"otherwise": "A wheel or corner hooks on a wall",
+"source": "reading"
+},
+{
+"feature": "Motor clamps of a small fighting robot",
+"put_it": "In the base, not on the lid, in the corners, holding both sides of the wheel",
+"because": "Everything stays in place with the lid off",
+"otherwise": "Taking off the lid pulls the motors out",
+"source": "[RockoRobotics](https://youtu.be/7JmhKSYnfbo)"
 }
 ]
