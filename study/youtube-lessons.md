@@ -8,7 +8,7 @@ Every video is one row in `youtube.csv`, with its link, how it was studied, the 
 |---|---|
 | Videos counted | 200 |
 | Full transcript read from start to end | 191 |
-| Of these, 20 frames looked at as well | 53 |
+| Of these, 20 frames looked at as well | 70 |
 | No speech: 20 frames spread over the video looked at | 9 |
 | Different channels | 123 |
 | Videos looked at and not counted | 107, reasons in `youtube-rejected.csv` |
@@ -198,6 +198,8 @@ From the videos whose frames were looked at. The last column says who gives the 
 | Dovetails on a panel | Two per edge, one near each end, and the next edge crosswise | One pair stops outward movement, the crossed pair stops lifting | The panel hinges round a single joint or slides out | Crossed pairs: maker. Near the ends: reading. Print N Repeat fOFZ8MdYnHU 5:23, 6:03 |
 | Rib between two walls | Diagonal, from wall to wall, or fill the area instead | A level rib is a bridge and sags in print | The rib droops and carries nothing | Maker. Slant 3D 8vz9b0zNMVg 1:01, 5:59 |
 | Flexure beams | At the two outer edges of the moving block, as long as the side allows, the same on both sides of the centre | A longer beam has less stress, and a matching pair moves the block straight | Short beams crack at their ends, a single side tilts the block | Length: maker. Layout: reading. Stephen Duke xbGP8WI_rxI 0:31, h3YcNqUmC-0 1:06 |
+| Hook and slot in a thin case wall | In the middle of the short ends. First thicken the wall there, then cut the slot behind the hook, all slopes at 45 degrees | The slot takes material away just where the wall has to bend and hold | The tongue breaks at its root, or the slot cuts through the outside | Material and slopes: maker. Middle of the ends: reading. Protolabs dahn-9FePeM 1:20, 3:56, 4:40 |
+| Seam between box and lid | Near an edge or running at a slant down a side wall, not across the middle of the visible face | The outer lines run all round and the eye follows the edge | A step or colour line stands out on the front | Maker. Slant 3D W5WdUF4Y_FI 2:53, 3:47 |
 
 ### Moving parts
 | What | Put it | Because | Otherwise | Whose reason, and where to see it |
@@ -210,6 +212,12 @@ From the videos whose frames were looked at. The last column says who gives the 
 | Foot of a tall arm | Spread well beyond the first joint | The weight of a stretched arm must stay inside the foot | It tips over when it reaches out | Reading. Skyentific tcDDDaSMW0I 16:12; James Bruton 1oVEH2k6rjY 8:11 |
 | Gears beside each other or beside a wall | A small raised ring close to each shaft, so only the ring touches | A small ring close to the axis has little drag | The whole side faces rub and jam | Reading. Christopher's Factory Tn0N-na8lUc |
 | Test or drive arm on an output | Wide round hub with a circle of screws, solid there, then narrowing to the tip | The turning force is highest at the hub | The arm breaks before the gearbox does, which happened in the maker's first test | More walls: maker. Shape: reading. Michael Rechtin G0DcM60lWSw 6:40 |
+| Bearing seat in a hollow arm or base | Join the seat to the outer wall with thin ribs all round, and put the lid screw posts in the rim | A bearing seat standing alone on a thin floor tilts under load | The joint leans although the bearing is good. The maker saw the base joint flex in plastic | Flex in the base: maker. Ribs: reading. How To Mechatronics 1QHJksTrk8s 4:35, 7:08 |
+| Printed shaft | Lay it flat on the bed, so the layers run along its length | The side force then crosses the lines instead of pulling layers apart | The shaft snaps between two layers | Maker. Model FACTORY Builds gocSfy8zPko 6:13 |
+| Pins and output bolts of a reducer | Hold every pin at both ends, between two plates | The gear pushes sideways on the pin | A pin held at one end leans, and the load goes to a few pins only. The maker's first version broke at the cam | Cam held at both ends: maker. Pins: reading. James Bruton tgEOpl880KM 3:06, 5:41 |
+| Large output bearing of a joint | Between the two screw circles: closing screws outside it, output screws inside it | The next link then hangs on the wide bearing and not on the motor shaft | The shaft bends, or the screws are blocked by the bearing | Reading. Koshiro Robot Creator Y_6SMIFWOcY 7:48, 8:25; James Bruton tgEOpl880KM 7:24 |
+| Servo joint | As a fork: servo fixed in one cheek, bearing in the other, with the far side free to slide a little. Metal horn for the shoulder | The servo only turns, the fork carries the weight | The servo gears carry the arm, and a plastic horn loses its teeth, which happened here | Maker. OmArTronics kEEwkNeE9UQ 8:23, 33:53 |
+| Two plates of an open gearbox | Spacers at the corners just outside the big gear (at least 2.5 mm from the teeth), a bearing for the output shaft in both plates, plate edge drawn tightly round these circles | Two plates on wide spacers hold the shafts parallel, and only needed material stays | The plates lean and the teeth meet at an angle, or a spacer touches the gear | Gap and tight outline: maker. Wide spacers: reading. The Skyline Spartabots t3fg5e-PKNc 7:40, 11:46, 15:52 |
 
 ### Layout of parts
 | What | Put it | Because | Otherwise | Whose reason, and where to see it |
@@ -219,6 +227,15 @@ From the videos whose frames were looked at. The last column says who gives the 
 | Housing outline | Follow the parts with an even wall, with ears only where screws are | Less weight and size, and every wall supports something inside | A plain box is bigger, and its flat walls bend | Reading. Mishin Machine WMgny-yDjvs 3:55; R.Botic v3g2VdduawI 2:42 |
 | Soft ribbed gripper finger | Hold only its wide base, keep the long contact face free | The finger wraps round the object only if it can bend | Held higher up it works as a stiff bar | Reading. Tazer rel5jg5wjvk 0:34, 5:51 |
 | Slots in a ring that holds blades | Start at the outer edge and stop well before the inner hole; use two rings at different heights | The ring stays closed, and two heights stop the blade from tilting | The ring falls into pieces, or the blades lean | Reading. MangoJelly Solutions 9WTvdZIBp9U 16:05, 21:41 |
+| Motor of an arm joint | Back toward the previous joint, with a belt to the axis, and vent holes in the wall round it | Weight near the previous joint is easier to lift, and an enclosed motor needs air | The arm lifts its own motors, and they get hot | Air: maker. Place: reading. Skyentific oFCUw1pXlnA 3:53, 4:44 |
+| Motor and steering servo of a small car | On a narrow spine along the middle, between the axles | Left and right weigh the same, and the wheels keep free room to turn | The car pulls to one side, or a wheel hits a part | Reading. Model FACTORY Builds gocSfy8zPko 8:36, 20:33 |
+| Cable at an arm joint | Through the hollow centre of the joint, or as a small spare loop beside it. Plug at the foot of the arm | The length changes little near the axis, and the arm comes off in one go | The cable pulls tight at one end of the movement | Maker. FRC 971 EHXUFjTa-A4 31:06; OmArTronics kEEwkNeE9UQ 24:46 |
+| Shell of an arm link | One stiff half carries motor, reducer and bearings, the other half is only a cover, with small screws right along the edge | All axes sit in one part, so they stay in line, and the cover can come off | With the bearings shared by two halves every opening moves the axes | Two halves: maker. Alignment: reading. Mishin Machine qJvvW9VOMgw 11:30, 14:27 |
+| Wheels on a round robot | On the middle line of the plate and inside its edge, electronics between them | It turns on the spot and nothing sticks out to catch | A wheel or corner hooks on a wall while turning | Reading. Nikodem Bartnik DrWF_xTzURI 7:01, 7:28 |
+| Motor of the turning base, drivers and power supply | Beside the arm on the ground plate, in a vented box, not on the arm | Nothing that stands still has to be lifted or turned | The arm is heavier and the cables twist | Reading. DIY Engineers nWLDvBrn2no 0:38, 3:48 |
+| Tie beam between two ends of a flat chassis | On top, from the front housing to the rear housing | Plate and beam form a frame, which bends far less than a plate | The plate bends and the shaft comes out of its place, which happened here | Maker. curv lab SWU7tfwpoAk 9:39, 12:42 |
+| Openings in a chassis plate | Mark the hole pattern of every part first, then cut openings only between them, leaving diagonal strips | The plate also stiffens the frame | A part loses its fixing, or the frame goes out of square | Diagonal strips: maker. Order: reading. Ozone Robotics 0RI9MWFob0A 9:37, 12:05 |
+| Motor clamps of a small fighting robot | In the base and not on the lid, in the corners, holding on both sides of the wheel | With the lid off everything still stays in place | Taking off the lid pulls the motors out | Maker. RockoRobotics 7JmhKSYnfbo 4:45, 5:28 |
 
 
 ## Where the makers disagree
@@ -244,8 +261,7 @@ My reading: this turns the lessons above into steps that an agent can run.
 12. Export a small fit sample first, and the full part after it fits.
 
 ## Limits, so nobody overstates this
-- "Studied" means the full spoken text was read from start to end (191 videos). For 53 of them 20 still frames were looked at as well. For the other 138 the picture was **not** looked at, so details shown only on screen are missing.
-- 17 of those were picked for a look at their pictures, but that was not done. They are marked in the log.
+- "Studied" means the full spoken text was read from start to end (191 videos). For 70 of them 20 still frames were looked at as well. The other 121 were judged clear from their text, and the picture was **not** looked at, so details shown only on screen are missing.
 - The CADelics series has no speech. For each of its videos 20 still frames were looked at.
 - Nobody watched whole videos. Steps between two frames can be missed, and sizes are quoted only where they could be read.
 - "Reading" in the placement tables means that the reason is mine, from the picture or from basic mechanics. The maker did not say it.

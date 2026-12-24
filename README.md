@@ -169,7 +169,7 @@ Projects whose CAD was made by an AI model are not counted. Learning from them w
   <img src="docs/images/tutorials-light.png" alt="200 modelling tutorials from 123 channels, by subject. Gears and reducers 35, mobile and walking robots 34, snaps, hinges, lids and part joining 32, robot arms 30.">
 </picture>
 
-A finished file shows what a designer did. A tutorial tells you why. So 200 videos by experienced makers were studied too, for their order of work, their reasons and their mistakes: 191 through the full transcript, 53 of those through still frames as well, and 9 silent ones through still frames alone. Each one is [listed with its link](study/youtube.csv).
+A finished file shows what a designer did. A tutorial tells you why. So 200 videos by experienced makers were studied too, for their order of work, their reasons and their mistakes: 191 through the full transcript, 70 of those through still frames as well, and 9 silent ones through still frames alone. Each one is [listed with its link](study/youtube.csv).
 
 ## What the designs taught us
 

@@ -30,7 +30,7 @@ By size of the machine, 329 designs are simple, 516 medium and 586 complex.
 
 ## The tutorials
 
-200 video tutorials from 123 channels were studied for how makers order their work and why. 107 more were looked at and left out, mostly because they only teach which button to press. 191 were studied by their full transcript, and for 53 of those 20 still frames were looked at too. The 9 silent ones were studied by 20 still frames each. The picture of the other 138 was not looked at. How each one was studied is in the `how_studied` column of `study/youtube.csv`. Numbers in them are the maker's own claims, for their own printer and material.
+200 video tutorials from 123 channels were studied for how makers order their work and why. 107 more were looked at and left out, mostly because they only teach which button to press. 191 were studied by their full transcript, and for 70 of those 20 still frames were looked at too. The 9 silent ones were studied by 20 still frames each. The picture of the other 121 was not looked at. How each one was studied is in the `how_studied` column of `study/youtube.csv`. Numbers in them are the maker's own claims, for their own printer and material.
 
 ## From notes to rules
 
