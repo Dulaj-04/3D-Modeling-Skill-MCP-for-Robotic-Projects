@@ -255,7 +255,7 @@ pass         wall 'plate'                3 mm is 7.5 lines of a 0.4 mm nozzle.
 </picture>
 
 - **Nothing here has been printed or strength tested yet.** The rules are common practice, not proof. Print a small fit test first.
-- **The full procedure has not been used on a real part from start to finish yet.** It was tried on paper, on two short requests.
+- **The full procedure has been used once on a real request,** the [pick-and-place arm](examples/pick-and-place-arm), as far as a finished 3D model. The arm has not been printed yet.
 - **No AI model was trained on these designs.** They were studied: files opened and measured by script, pictures looked at, notes written by Claude.
 - **Not every file would open.** Some CAD files are saved without a readable shape or need the maker's own program. The study pages count them and say why.
 - **What a shape is for is a reading of it,** not the designer's own words, unless a note says "team says".
@@ -265,6 +265,7 @@ The method, counting rules and all limits are in [docs/how-it-was-studied.md](do
 
 ## Worked examples
 
+- **[Pick-and-place arm](examples/pick-and-place-arm):** a test of the skill and MCP server on a real request, from line art and sketch to a model built in SolidCraft. Its page lists what passed, what failed and what is not done. Not printed yet.
 - **[Six-axis practice arm](examples/six-axis-practice-arm):** a servo arm modelled in code, with its script and motion checks. It is a study model, not for printing.
 
 ## In this repository
@@ -273,7 +274,7 @@ The method, counting rules and all limits are in [docs/how-it-was-studied.md](do
 skills/3d-modeling/     the skill: SKILL.md, guides and two calculators
 src/robot_design_mcp/   the MCP server and its data
 study/                  the study logs, what was left out, the lessons, and the merged rules
-examples/               the sensor mount sketches and the practice arm
+examples/               the sensor mount sketches, the pick-and-place arm test and the practice arm
 scripts/                rebuild the data and images, and check every number in this page
 tests/                  run with: pip install -e ".[step,dev]" && pytest
 ```
