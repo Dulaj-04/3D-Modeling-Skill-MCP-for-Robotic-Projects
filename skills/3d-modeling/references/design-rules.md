@@ -11,11 +11,53 @@ These are the details behind "Think like an experienced robot designer". The nam
 | Free hole for M3 | 3.2 mm (353 of 663 GitHub designs with measured holes) or 3.4 mm (255). Suggest 3.4 for FDM, 3.2 on a printer known to be accurate |
 | Exactly 3.0 mm holes | In 465 designs, for tight fits or drilling. Never use 3.0 for a free M3 screw |
 | M3 screw cutting its own thread | 2.5-2.9 mm |
-| M3 heat-set insert | 3.9-4.3 mm is common; the insert's datasheet decides |
+| M3 heat-set insert | 3.9-4.3 mm is common in the designs; the insert's datasheet decides, see below |
 | Free holes for M2, M4, M5 | 2.1-2.4, 4.4-4.6 and 5.2-5.5 mm |
 | Seat for a 608 bearing | 22.0-22.4 mm |
 | Measured thickness | Typical 4.0 mm, middle half 3.0-5.5 mm (measured in 581 GitHub and competition designs) |
 | Part size | 89% of GitHub parts fit in 180 mm, 96% in 256 mm |
+
+## Standard hardware sizes
+
+In mm, from the open PD Warehouse library (read 2027-01-02). The insert table was also checked against the makers' own pages, and bearings 608 and 623 against SKF. Heads and nuts are the largest the standard allows, so pockets need clearance on top.
+
+| | M2 | M2.5 | M3 | M4 | M5 |
+|---|---|---|---|---|---|
+| Free hole, close / normal / loose | 2.2 / 2.4 / 2.6 | 2.7 / 2.9 / 3.1 | 3.2 / 3.4 / 3.6 | 4.3 / 4.5 / 4.8 | 5.3 / 5.5 / 5.8 |
+| Hole to tap in metal | 1.6 | 2.05 | 2.5 | 3.3 | 4.2 |
+| Socket head ISO 4762, width x height | 3.98 x 2 | 4.68 x 2.5 | 5.68 x 3 | 7.22 x 4 | 8.72 x 5 |
+| Its hex key | 1.5 | 2 | 2.5 | 3 | 4 |
+| Button head ISO 7380-1 | - | - | 5.7 x 1.65 | 7.6 x 2.2 | 9.5 x 2.75 |
+| Countersink for ISO 10642, 90 degrees | - | - | 6.72 | 8.96 | 11.2 |
+| Hex nut ISO 4032, flats x height | 4 x 1.6 | 5 x 2 | 5.5 x 2.4 | 7 x 3.2 | 8 x 4.7 |
+| Lock nut DIN 985, height | - | - | 4 | 5 | 5 |
+| Washer ISO 7089, width x thickness | 5 x 0.35 | 6 x 0.55 | 7 x 0.55 | 9 x 0.9 | 10 x 1.1 |
+
+A flat screw's length includes its head; the other screws are measured from under the head.
+
+**Heat-set inserts, by the code on the packet.** Depth is for a blind hole: insert length plus 1 mm. Ruthex says printed holes often come out 0.2 to 0.3 mm small, so print a test hole.
+
+| Insert | Hole | Depth | Plastic around it |
+|---|---|---|---|
+| M2 x 3 CNC Kitchen; M2 x 4 ruthex | 3.2 | 4; 5 | 1.3 |
+| M2.5 x 4 CNC Kitchen | 4.0 | 5 | 1.6 |
+| M3 x 5.7, both makers | 4.0 | 6.7 | 1.6 |
+| M3 x 3 CNC Kitchen | 4.0 | 4 | 1.6 |
+| M3 x 5 x 4 "Voron", both makers | 4.4 | 5 | 1.6 (ruthex gives 1.3) |
+| M4 x 8.1 CNC Kitchen; ruthex | 5.7; 5.6 | 9.1 | 2.1 |
+| M5 x 9.5 CNC Kitchen; ruthex | 6.5; 6.4 | 10.5 | 2.6 |
+
+**Small bearings.** A spacer on the shaft must press only on the inner ring, and a shoulder in the housing only on the outer ring. Otherwise the bearing drags. The ranges for the housing are narrow, so a printed shoulder needs a test piece.
+
+| Bearing | Bore x outside x width | Shaft spacer, outside diameter | Hole in the housing shoulder |
+|---|---|---|---|
+| 623 | 3 x 10 x 4 | 4.2-5.1 | 8.2-8.8 |
+| 624 | 4 x 13 x 5 | 5.8-6.6 | 11.2, no spare room |
+| 625 | 5 x 16 x 5 | 7.4-8.3 | 13.3-13.6 |
+| 626 | 6 x 19 x 6 | 8.4-11 | 16.5-16.6 |
+| 608 | 8 x 22 x 7 | 10-12 | 19.2-20 |
+
+**Motion parts.** NEMA 17: 42.3 mm square, M3 threads 31 mm apart, 22 mm round step 2 mm high, 5 mm shaft; length and shaft differ by maker. LM8UU: 8 x 15 x 24. MGN9 rail: 9 wide, holes every 20; MGN12 rail: 12 wide, holes every 25; both take M3. Carriage threads are only 3 mm (MGN9) and 3.5 mm (MGN12) deep, so work out that screw's length exactly.
 
 ## Order of work in the CAD program
 - **Layout before parts:** One sketch or skeleton holds every axis, centre distance, belt length and outer limit. Parts read from it, never from each other. Put each link's axis on its origin. (Team-4400-FRC-2023-CAD)
@@ -27,6 +69,7 @@ These are the details behind "Think like an experienced robot designer". The nam
 - **One table of sizes:** Every shared size lives once in a table, with one clearance value per kind of fit. Resize there, never by scaling the shape, because that scales the clearances too. Screws, servo pockets and sensor clips keep their size. (Karibous-2022-Hardware)
 - **Stable references:** Attach features to named planes and sketches, not to faces made by other features. Centre by symmetry, not by a typed half-width. (Master FreeCAD, video)
 - **Counts are risky:** Changing a number of teeth, planets or copies breaks more than changing a length. Rebuild and check after each one. (Nick Widmann, video)
+- **Fixed meeting points:** Agree where two parts meet (axis, face, hole pattern) before drawing either, and name those points. Each part can then change freely behind them, and several people can work at once. (PartUp)
 
 ## Fits and adjustment
 Starting values for a test piece, as makers reported them. The gap is what they typed in, so confirm on the user's printer:

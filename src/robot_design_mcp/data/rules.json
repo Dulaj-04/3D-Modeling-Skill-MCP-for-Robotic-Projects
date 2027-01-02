@@ -741,5 +741,12 @@
 "name": "Three pictures",
 "rule": "Show an assembly closed, pulled apart and cut through the joint. Keep a plain block twin of each moving link for fast collision checks.",
 "designs": "Integrated-Cycloidal-Robotic-Actuator; SUSTAINA-OP"
+},
+{
+"id": "R103",
+"topic": "Order of work in the CAD program",
+"name": "Fixed meeting points",
+"rule": "Agree where two parts meet (axis, face, hole pattern) before drawing either, and name those points. Each part can then change freely behind them, and several people can work at once.",
+"other_source": "[PartUp](https://github.com/pzfreo/partup)"
 }
 ]

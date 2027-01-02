@@ -41,7 +41,7 @@ The two drawings look like this. Both come from the [sensor mount example](examp
 
 ## The knowledge base
 
-Everything learned in the study is also kept as linked notes in [Obsidian](https://obsidian.md), a note-taking app. This is its graph. Each dot is one note and each line is a link between two notes: **2,009 notes and 7,998 links**.
+Everything learned in the study is also kept as linked notes in [Obsidian](https://obsidian.md), a note-taking app. This is its graph. Each dot is one note and each line is a link between two notes: **2,028 notes and 8,045 links** on 2 January 2027. The pictures are from 24 December 2026, when it had 19 notes fewer.
 
 <img src="docs/images/knowledge-graph.png" alt="Screenshot of the knowledge graph in Obsidian. Designs are grey, videos and channels purple, rules orange, placement reasons yellow, mistakes red, mechanisms green, robot types blue and contests turquoise." width="100%">
 
@@ -78,7 +78,7 @@ The knowledge comes from a study of real robots and of the people who model them
 | **875** | designs seen whole, pulled apart and cut open |
 | **200** | modelling tutorials studied, from 123 channels |
 | **247** | designs from robot competitions, 84 with a result confirmed by an outside source |
-| **102** | modelling rules, merged so that nothing is said twice |
+| **103** | modelling rules, merged so that nothing is said twice |
 | **923** | more designs looked at and left out, each with the reason |
 
 Every one of the 1,431 is [listed with its link and licence](SOURCES.md), so you can check the number yourself. Nothing has been printed yet: see [how far to trust this](#how-far-to-trust-this).
@@ -283,5 +283,7 @@ tests/                  run with: pip install -e ".[step,dev]" && pytest
 ## Credits
 
 Thank you to the makers of all 1,431 designs and 200 tutorials. This repository holds notes and measurements about their work, never their CAD files or pictures. The robots on the cover are illustrations drawn for this page. Each design keeps its own licence, listed in [SOURCES.md](SOURCES.md). If one is yours and you want something corrected or removed, please open an issue.
+
+Later additions come from the blog [Experiments in 3D](https://experimentsin3d.substack.com) by Paul Fremantle and the open tools described there. The standard hardware sizes are from [PD Warehouse](https://github.com/pzfreo/pd_warehouse) (Apache 2.0).
 
 Made by [Dulaj Wickramanayake](https://github.com/Dulaj-04), with the study and code done by Claude. Code, skill and notes are under the [MIT licence](LICENSE).

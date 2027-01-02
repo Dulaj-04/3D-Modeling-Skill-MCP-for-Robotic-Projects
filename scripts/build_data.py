@@ -276,7 +276,8 @@ def knowledge(designs):
     drop_empty = lambda d: {k: v for k, v in d.items() if v}
     return dict(
         rules=[drop_empty(dict(id=r["id"], topic=r["topic"], name=r["name"], rule=r["rule"],
-                               designs=r["example_designs"], videos=r["video_channels"])) for r in table("merged-rules")],
+                               designs=r["example_designs"], videos=r["video_channels"],
+                               other_source=r["other_source"])) for r in table("merged-rules")],
         mistakes=[dict(kind=r["group"], went_wrong=r["what_went_wrong"], why=r["why"], do_this=r["do_this_instead"],
                        source=r["source"]) for r in table("mistakes")],
         placement=[dict(feature=r["feature"], put_it=r["put_it"], because=r["because"], otherwise=r["otherwise"],

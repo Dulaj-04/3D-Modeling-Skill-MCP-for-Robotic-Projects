@@ -38,9 +38,9 @@ def main():
 
     copies = sum(int(r["exact_copies_not_opened"]) for r in rows["github"])
     known = set(flat(S)) | {float(copies), float(S["videos"]["transcript_read"] - S["videos"]["transcript_and_frames"])} | {float(S["designs"] + S["not_counted"])}
-    # 2026: the date. 100: servo SO-ARM100. 273, 985, 4032: standards.
-    # 2009, 7998: notes and links in the Obsidian graph, counted from the notes, which are not in this repository.
-    elsewhere = {2026.0, 273.0, 2009.0, 7998.0}
+    # 2026, 2027: dates. 100: servo SO-ARM100. 273, 985, 4032: standards.
+    # 2028, 8045: notes and links in the Obsidian graph, counted from the notes, which are not in this repository.
+    elsewhere = {2026.0, 2027.0, 273.0, 2028.0, 8045.0}
     for page in PAGES:
         t = (ROOT / page).read_text(encoding="utf-8")
         t = re.sub(r"""\]\([^)]*\)|https?://\S+|width="\d+%?"|SO-ARM\d+|NIH 3D""", " ", t)

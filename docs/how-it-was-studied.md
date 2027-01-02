@@ -34,7 +34,13 @@ By size of the machine, 329 designs are simple, 516 medium and 586 complex.
 
 ## From notes to rules
 
-The four sets of lessons said many things more than once. They were merged into 102 rules in 11 topics, in `study/knowledge/`. The same folder holds the mistakes, the reasons for placing each feature, the reasons for common shapes, and the cases people forget to mention. The example designs named with a rule were checked against the logs.
+The four sets of lessons said many things more than once. They were merged into 103 rules in 11 topics, in `study/knowledge/`, counting one rule added later (see below). The same folder holds the mistakes, the reasons for placing each feature, the reasons for common shapes, and the cases people forget to mention. The example designs named with a rule were checked against the logs.
+
+## Added on 2 January 2027
+
+One rule, four mistakes, the tables of standard screw, insert and bearing sizes, and several checks in the skill come from other reading: the twelve posts of the blog [Experiments in 3D](https://experimentsin3d.substack.com) by Paul Fremantle, and the code and documents of [PD Warehouse](https://github.com/pzfreo/pd_warehouse), [build123d-mcp](https://github.com/pzfreo/build123d-mcp), [PartUp](https://github.com/pzfreo/partup) and [augura](https://github.com/pzfreo/augura). They are not part of the designs and tutorials counted above.
+
+The posts were read as text, without their pictures. The tools were not run. The insert table was also compared with the makers' own pages, and two of the five bearings with SKF. The other hardware sizes come from PD Warehouse alone, so check any size that decides a fit.
 
 ## Limits
 

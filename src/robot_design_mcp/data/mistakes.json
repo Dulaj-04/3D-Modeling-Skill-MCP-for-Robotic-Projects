@@ -180,5 +180,33 @@
 "why": "The layout was drawn before the datasheet was read",
 "do_this": "Put datasheet sizes into the layout before the line art",
 "source": "Claude's own work"
+},
+{
+"kind": "Making",
+"went_wrong": "A tool needed a second version",
+"why": "It relied on a blind tapped hole of exact depth, which is hard to repeat by machine",
+"do_this": "Make the depth not matter: through hole, shoulder, or spare room under the screw",
+"source": "[Experiments in 3D](https://experimentsin3d.substack.com/p/from-3d-printing-to-cnc-manufacture)"
+},
+{
+"kind": "Checking",
+"went_wrong": "Library sizes were wrong: a 638 bearing 6 mm wide instead of 9, M12 clearance hole 14 mm instead of 13.5",
+"why": "A table was copied without a second source (R)",
+"do_this": "Two sources for every bought size that decides a fit",
+"source": "[pd_warehouse](https://github.com/pzfreo/pd_warehouse)"
+},
+{
+"kind": "Checking",
+"went_wrong": "Removing one rounded edge took away 13 times its volume",
+"why": "The cutting shape was wider than the feature",
+"do_this": "Remove the exact face, then compare volume before and after",
+"source": "[build123d-mcp](https://github.com/pzfreo/build123d-mcp)"
+},
+{
+"kind": "Checking",
+"went_wrong": "AI-written models had the wrong size, loose pieces or a lost hole, and still looked right",
+"why": "The code looked plausible and only a picture was checked",
+"do_this": "Measure after each step and count the features at the end",
+"source": "[Experiments in 3D](https://experimentsin3d.substack.com/p/i-asked-claude-what-would-help-it)"
 }
 ]

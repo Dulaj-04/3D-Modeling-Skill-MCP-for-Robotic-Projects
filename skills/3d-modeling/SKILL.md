@@ -19,7 +19,7 @@ A thinking guide and three working parts. Read **Think like an experienced robot
 | `references/fdm-design-rules.md` | Any part that will be 3D printed: walls vs infill, clearances, holes, orientation, overhangs, materials, fasteners, servo pockets and horns, mass estimates, test coupons |
 | `references/freecad-mcp-scripting.md` | About to write geometry code: how the FreeCAD tools behave, API cheat sheet, verification and export snippets, failure handling |
 | `references/design-reasons.md` | Before the line art: why each feature goes where it does, why shapes look as they do, designs to start from |
-| `references/design-rules.md` | Before the size table: common sizes and 102 rules from real designs, by topic |
+| `references/design-rules.md` | Before the size table: common sizes, standard screw, insert and bearing sizes, and 103 rules by topic |
 | `references/design-thinking-examples.md` | A part with a real choice of layout: three requests walked through the thinking steps |
 | `references/robot-arm/README.md` | Any gripper / arm / lift task. Index and good starting choices |
 | `references/robot-arm/sg90-arm-design-patterns.md` | Before drawing any servo joint, mount, horn interface or gripper: how SG90/MG90S arms are designed, how they are kept light, what fails |
@@ -112,7 +112,7 @@ With the line art, say in two or three plain sentences what you chose, the main 
 
 ### Mistakes already made, so do not repeat them
 
-26 failures: ones that makers had with real parts, and ones that checks found in Claude's own drawings, which were never printed. "(R)" marks a cause that is Claude's reading. Go through the table twice, before the detailed sketch and before showing the model, and act on every row that fits the part. Mention one to the user only if a risk is left.
+30 failures: ones that makers had with real parts or CAD models, and ones that checks found in Claude's own drawings, which were never printed. "(R)" marks a cause that is Claude's reading. Go through the table twice, before the detailed sketch and before showing the model, and act on every row that fits the part. Mention one to the user only if a risk is left.
 
 | Check | What went wrong | Why | Do this instead | Where |
 |---|---|---|---|---|
@@ -142,6 +142,10 @@ With the line art, say in two or three plain sentences what you chose, the main 
 | Checking | An AI's own check passed 33 parts, and one had a loose piece | It trusted numbers and did not look | Test for one connected solid, then look at each part and a cut | [Roborear](https://youtu.be/FhnlcznWAUo) |
 | Checking | Trial sketch: an M3 x 12 screw reached only 3 mm into its insert | Bar and gap were left out of the length | Write the sum for every screw: all it passes through, plus the grip | Claude's own work |
 | Checking | Trial line art held a sensor board by its edges, but only 1.5 mm of edge was free | The layout was drawn before the datasheet was read | Put datasheet sizes into the layout before the line art | Claude's own work |
+| Making | A tool needed a second version | It relied on a blind tapped hole of exact depth, which is hard to repeat by machine | Make the depth not matter: through hole, shoulder, or spare room under the screw | [Experiments in 3D](https://experimentsin3d.substack.com/p/from-3d-printing-to-cnc-manufacture) |
+| Checking | Library sizes were wrong: a 638 bearing 6 mm wide instead of 9, M12 clearance hole 14 mm instead of 13.5 | A table was copied without a second source (R) | Two sources for every bought size that decides a fit | [pd_warehouse](https://github.com/pzfreo/pd_warehouse) |
+| Checking | Removing one rounded edge took away 13 times its volume | The cutting shape was wider than the feature | Remove the exact face, then compare volume before and after | [build123d-mcp](https://github.com/pzfreo/build123d-mcp) |
+| Checking | AI-written models had the wrong size, loose pieces or a lost hole, and still looked right | The code looked plausible and only a picture was checked | Measure after each step and count the features at the end | [Experiments in 3D](https://experimentsin3d.substack.com/p/i-asked-claude-what-would-help-it) |
 
 ### Speak up without being asked
 
@@ -207,7 +211,7 @@ This covers every bought or existing thing that goes into the design or touches 
 
 1. **Get the exact type.** "A servo" or "an ESP32" is not enough, because boards and servos with nearly the same name differ in size. Ask for the brand, model and version. If they are unsure, name the common types and how to tell them apart.
 2. **Ask for a few photos of the real thing.** Two to four are enough: the top, the underside or label with any printed text readable, and the side with the connectors or shaft, with a ruler beside it if possible. One photo of all the screws, nuts and bearings together is fine. Use the photos to check it is the right component, not to take sizes, because angle and lens distort them. If they cannot send any, carry on, say the match is not confirmed by photo, and rely on their measurements.
-3. **Find the official datasheet or drawing.** Look on the maker's own site first, then for a copy of the maker's document on a distributor's site. Open it and read the dimension drawing itself. Do not take sizes from memory, a shop listing, a search summary or somebody's 3D model. For standard hardware, the official source is the standard or the maker's catalogue, such as ISO 4762 for socket-head screws and ISO 4032 for hex nuts.
+3. **Find the official datasheet or drawing.** Look on the maker's own site first, then for a copy of the maker's document on a distributor's site. Open it and read the dimension drawing itself. Do not take sizes from memory, a shop listing, a search summary or somebody's 3D model. For standard hardware, the official source is the standard or the maker's catalogue, such as ISO 4762 for socket-head screws and ISO 4032 for hex nuts. For screws, nuts, washers, inserts, bearings, circlips, linear rails and NEMA motors, start with the sizes in `references/design-rules.md`, then the open PD Warehouse library (github.com/pzfreo/pd_warehouse, one small text file per size in `parts/`). Each file gives the sizes, and for screws the lengths sold and the holes to make. It is a second-hand source that marks some parts as not validated, so check any size that decides a fit against the maker or the standard. It has no servos, circuit boards or sensors.
 4. **Compare the photos with the datasheet.** Check the printed name and version, the outline, the number and position of holes, the connector type and position, and the shaft or horn. Tell the user what matches, what does not, and what the photos do not show. If something differs, it may be a clone or another version: ask before using that datasheet.
 5. **Show what you found and ask.** Send a short table with each size you will use, the value, and a link to where it came from: body, mounting holes and spacing, shaft or horn, connector position and plug, head and nut size, tallest point. Put all the small hardware in one table, so it is quick to check. Then ask: "These are the sizes from the datasheet. Are they right for the one you have?"
 6. **Point out doubts.** List sizes the datasheet does not give, and places where two official documents disagree, with both values. For each, say what to measure and where to put the calipers. Parts that are often cloned, such as SG90 and MG90S servos and cheap sensor modules, need one or two quick caliper checks even when the datasheet is clear.
@@ -272,7 +276,8 @@ Add the rows for the kind of part:
 
 Rules for this stage:
 
-- Suggested values come from `references/fdm-design-rules.md`, adjusted to their printer if a test piece has been measured. Heat-set M3 inserts need about 1.6 mm of plastic around the hole, and the hole size comes from the insert's own datasheet.
+- Suggested values come from `references/fdm-design-rules.md`, adjusted to their printer if a test piece has been measured. Heat-set M3 inserts need about 1.6 mm of plastic around the hole, and the hole size comes from the insert's own datasheet. The thread name is not enough: two M3 inserts of 4 mm length from one maker need a 4.0 mm and a 4.4 mm hole. Ask for the full code on the packet.
+- Choose screw lengths that are sold. M3 socket heads come in 5, 6, 8, 10, 12, 16, 20, 25 and 30 mm.
 - You can suggest which screw, insert or bearing to use, but its sizes still go through Stage C. Sizes of anything we did not make come only from there, confirmed by the user. Never put a guessed value in those rows; leave it as "needs measuring".
 - "I don't know" or "you decide" accepts your suggestion for that row. Mark it as suggested, so it is easy to find if the part does not fit.
 - Say whether a hole or shaft number is a diameter or a radius, and whether a gap is per side or total.
@@ -285,6 +290,8 @@ Before drawing, go through "Speak up without being asked", test the sheet, and t
 - Screw length: thickness under the head, plus the nut or enough thread, without hitting the bottom of the hole.
 - Plastic left around each hole, insert and pocket.
 - Everything fits inside the space limit, in every position it moves through.
+- No function depends on the exact depth of a blind hole or thread. Let a shoulder, a through hole or a screw with spare room set the position.
+- Every spacer or shoulder beside a bearing touches only the ring it should (sizes in `references/design-rules.md`).
 - Every screw can be reached, every plug can go in, and the parts can be put together in some order.
 - Clearances add up across a chain of parts.
 - It fits on the print bed, and has a sensible print direction. If it does not fit, choose where it splits and hide the joining tabs inside.
@@ -348,14 +355,22 @@ Sketch the kinematics as a skeleton of named points and axes and run the numbers
 - **If SolidCraft's MCP tools are connected, use them.** Read its `solidcraft-modeling` guide with `skill_reference` first, keep every size from the sheet as a named parameter, name every feature, and check the result with its measuring tools. Then skip the FreeCAD notes below.
 - **Otherwise: FreeCAD through the MCP tools** (`execute_code`, `create_document`, `create_object`). Parametric Python, screenshots for visual checks, STEP/STL export. Details in `references/freecad-mcp-scripting.md`.
 - **Check it is alive** with a tiny script (print the FreeCAD version, no screenshot) or `get_rpc_status`. If the tools error out and no headless FreeCAD exists, say so plainly and tell the user what to start (FreeCAD with the MCP add-on running). The connection can drop mid-session (connection refused, or a call that never returns): retry `get_rpc_status`, then continue with sandbox-side work (planar model, calculations, documents) and say what could not be built. FreeCAD runs on the user's own PC, so files it writes are on their machine, not in the sandbox.
+- **Other tools worth offering.** Claude has read their documents but not yet made a part with them, so try a small piece first:
+  - `build123d-mcp`: Python CAD with measuring, comparing, snapshots and a resize test built in. In its author's single runs it was clearly better at changing existing parts (0.706 against 0.621) and slightly worse at new ones (0.596 against 0.631) than the same model without it.
+  - Claude's 3D Builds page: a model the user can turn, resize and export in the browser. Its language, Partdown, joins parts at named points and keeps checks inside the file. Use it only after the sketch is approved.
+  - `augura`: reads a STEP file and reports overhangs, thin walls, tipping and the best print direction.
 - **Fallback:** generate the model in the sandbox with CadQuery (`pip install cadquery --break-system-packages`) or OpenSCAD, export STEP/STL, and present the files. Say which tool made them.
 - Never describe a model as built, checked or printable if the tool failed or the checks were not run.
 
 ### 5. Model parametrically, skeleton first
 - Follow "Order of work in the CAD program" in `references/design-rules.md`. This list adds what matters when a script or an MCP builds the model.
 - One parameter block at the top (mm, degrees). Every dimension derives from it, including clearances (`CLR_SLIDE = 0.3`, `CLR_PRESS = 0.1`), so a fit that fails on the first print is a one-number change.
+- **Give each main size an allowed range and write the limits into the script** (`assert 50 <= width <= 150`, thinnest wall, outside size, one solid). A later change that breaks the design then stops with a message instead of giving a bad part.
+- **Main form first.** Name what the body is: plate, thin shell, turned part, open frame or solid block. Build that alone and compare front, side and top with the approved sketch before adding holes and ribs. If the form is wrong, rebuild it. Do not patch it with cuts and rounded edges.
+- **One feature at a time, and measure after each.** If volume and number of faces did not change, the cut or join silently failed. Save a copy before rounding edges, hollowing or blending. Let joined solids overlap slightly, because faces that only touch often do not fuse.
+- **Name the points where parts meet** ("under the screw head", "top of the washer", "servo axis") and place parts in the assembly by joining those points, not by typed coordinates. A part can then be redrawn completely and still fits while its meeting points stay. After each change, check whether a meeting point moved.
 - One function per part, each returning a solid, modelled **in its print orientation** (largest flat face down, no supports where avoidable). Build a separate assembly document by placing copies.
-- Model the hardware that matters as dummy solids (servo body, horn, screws, box) so interference and range-of-motion checks are real.
+- Model the hardware that matters as dummy solids (servo body, horn, screws, box) so interference and range-of-motion checks are real. Do not draw standard hardware by hand if a library has it. Library screws usually have no thread, so a screw overlaps its nut or insert on purpose: list that pair as intended. Library bearings are often one block that does not turn.
 - Name objects clearly; keep the script in the project so a later change re-runs it.
 - Servo interfaces: pocket from caliper data, a pocket for the bundled horn (never a printed spline), far-side bushing or bearing so the servo shaft carries torque only.
 
@@ -374,10 +389,23 @@ Run these and report the numbers (see the snippets in `freecad-mcp-scripting.md`
 11. Re-open the exported STEP or STL and compare its size and volume with the model.
 12. Run the motion and assembly checks again after adding any part, cable or gripper. Old joint limits no longer count.
 
-Report each check as pass, fail or not checked. A check that relies on an estimated or placeholder size is "not checked", never a pass.
+13. **Asked against built.** Go down the approved size table and the list of features, and put the value measured on the finished model beside each row. Count the features as well: 4 holes asked, 4 found, on the right spacing. Volume and pictures hide a missing hole. Recount after rounding edges, because that can shorten a hole or remove an edge.
+14. **Will it print?** The balance point lies above the area that touches the bed. Suggest a brim if that area is under about 50 mm2, or if the height is more than 6 times the square root of the area. No wall is thinner than two nozzle widths. These limits are augura's starting values, not test results.
+
+If a check fails, write down the difference in numbers, fix that one thing and run the affected checks again. After two failed repairs of the same spot, build that feature another way.
+
+For each row say how you know it: measured on the model, found by a feature search, calculated, or cannot be checked here (real strength, wear, grip). Report each check as pass, fail or not checked. A check that relies on an estimated or placeholder size is "not checked", never a pass.
 
 ### 7. Export and hand over
 STEP for the assembly, one STL per printed part in print orientation, the source script and `.FCStd`, plus a short build sheet: material, layer height, walls, infill, orientation, supports, hardware list (screws, pins, pads) and tolerance assumptions. Save the files where the user can open them, and tell them the folder. In the Claude app, use `/mnt/user-data/outputs/` and `present_files`.
+
+**A drawing has a purpose, so check it for that one.** For the user's approval it needs the shape and every size. For a workshop (CNC, laser, turning) it also needs material, general tolerance, fits, threads and surface finish. For inspection it needs the reference faces too. Mark anything the user has not decided as "not specified"; never invent it. Make the drawing again from the final model after every change, so the two cannot disagree.
+
+### Changing a part that already exists
+1. Measure the old part first: outside size, volume, and every hole with its position. Check that it is one sound solid. If it is broken, repair it before the change, as a separate step.
+2. Ask what must stay the same, usually the mounting holes and the faces that meet other parts.
+3. Change the named size or the one feature in the source, never the exported STEP or STL if a source exists.
+4. Compare old and new. Only the requested feature may differ. If more volume disappeared than the feature had, the cut was too wide: remove that exact face or edge instead. In one test a wide cut took away 13 times the volume of the rounded edge it was meant to remove.
 
 ### 8. Close the loop with a printed test
 First prints are tolerance tests. If a part does not fit, ask where it touches and for a caliper reading there before changing anything. Print a small coupon (slider slot, pin hole, servo pocket) before the full part, measure it, and update the clearance constants. For a critical fit, print a ladder of sizes with each size written on the piece, and let the user choose by hand. For a change to a large part, print only the changed area. Record what the printer actually achieved, since the next design should use that number. Weigh the print and compare it with the model, and test a loaded joint many times, not once.
@@ -426,5 +454,7 @@ Before Stage E, read the parts of `references/design-rules.md` that fit the job:
 - Designing around a placeholder servo box. One published arm did this, and no joint could be assembled after a 22-hour print.
 - One estimated size among measured ones. That is the spot that will not fit.
 - Saying "all checks passed" when a check never looked at the thing that was wrong.
+- A valid, watertight model of the wrong shape. "Valid" says nothing about whether it is what the user asked for.
+- Typing a number from one result into the next step. Read it from the model in code.
 - A robot that ends up too heavy for its servos, because nobody set a weight budget before drawing.
 - Mixing up left and right or up and down. Name directions by a visible face, such as "the side with the USB plug".
